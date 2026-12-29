@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+.reference/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+test-results/
+

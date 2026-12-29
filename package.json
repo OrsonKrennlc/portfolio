@@ -1,0 +1,44 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "pages": "node scripts/pages.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OrsonKrennlc/portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "bugs": {
+    "url": "https://github.com/OrsonKrennlc/portfolio/issues"
+  },
+  "homepage": "https://github.com/OrsonKrennlc/portfolio#readme",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^6.0.0",
+    "@fontsource/caveat": "^6.0.1",
+    "@fontsource/inter": "^6.0.1",
+    "@fontsource/jetbrains-mono": "^6.0.1",
+    "@fontsource/jost": "^6.0.0",
+    "@fontsource/junge": "^6.0.0",
+    "@fontsource/jura": "^6.0.1",
+    "@fontsource/marcellus-sc": "^6.0.0",
+    "@fontsource/playfair-display": "^6.0.1",
+    "@fontsource/unbounded": "^6.0.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2"
+  }
+}
