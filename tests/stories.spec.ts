@@ -9,12 +9,31 @@ test('home content stays inside the same safe area',async({page})=>{
     await page.setViewportSize({width,height:1080})
     for(const selector of ['header','.hero h1 svg','.bar','.toolbar','.gallery','footer']){
       const rect=await page.locator(selector).boundingBox()
-      expect(rect!.width).toBeLessThanOrEqual(1440)
+      expect(rect!.width).toBeCloseTo(width*(width > 760 ? .75 : .92),0)
       expect(rect!.x+rect!.width/2).toBeCloseTo(width/2,0)
-      if(width>=1920)expect(rect!.width).toBe(1440)
     }
   }
 })
+
+for(const scale of [1,1.25,1.5,1.75,2]){
+  test('desktop safe area at '+scale*100+'% display scaling',async({browser})=>{
+    const width=Math.round(1920/scale)
+    const page=await browser.newPage({viewport:{width,height:Math.round(898/scale)},deviceScaleFactor:scale,reducedMotion:'reduce'})
+    try{
+      for(const slug of ['','roamline/','stillhere/']){
+        await page.goto((process.env.PORTFOLIO_URL||'http://127.0.0.1:3212')+'/'+slug)
+        await page.evaluate(()=>document.fonts.ready)
+        const selectors=slug?['#overview .ends','.folio>.ends','.folio>section:nth-of-type(2) h2']:['header','.hero h1 svg','.gallery','footer']
+        for(const selector of selectors){
+          const box=await page.locator(selector).first().boundingBox()
+          expect(box!.x).toBeCloseTo(width/8,0)
+          expect(box!.width).toBeCloseTo(width*.75,0)
+        }
+        expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(width)
+      }
+    }finally{await page.close()}
+  })
+}
 
 for(const slug of ['roamline','stillhere']){
   test(slug+' at 1080p',async({page},info)=>{
