@@ -1,0 +1,380 @@
+{
+  "headings": [
+    "←   All works",
+    "Background",
+    [
+      "Contextualization",
+      "Impossible",
+      "Possible",
+      "Use in\nordinary\nresidential\nbuildings",
+      "Calming",
+      "Vision",
+      "Unobtrusive",
+      "Mental\nhealth",
+      "Plausible",
+      "Probable"
+    ],
+    "Existing Approaches",
+    "Interview",
+    "Research Basis",
+    "Design Goals",
+    "Test Plan",
+    "System Design",
+    "Service Blueprint",
+    "Hardware",
+    "Product Showcase"
+  ],
+  "intro": "Ambient wayfinding for older adults\nThis is an individual project",
+  "context": [
+    [
+      "Aging in place",
+      "The UN Decade of Healthy Ageing (2021–2030) calls for communities where older adults can get around on their own."
+    ],
+    [
+      "Seeing the floor",
+      "In dim light, the edge of a step can blend into the floor."
+    ],
+    [
+      "Remembering turns",
+      "An entrance sign shows the route once. Residents still have to remember each turn."
+    ],
+    [
+      "Design opportunity",
+      "Could a strip of light mark the route, with arrows appearing only at turns where residents pause?"
+    ]
+  ],
+  "visions": [
+    "NORMAL VISION",
+    "AGE-RELATED DECLINE",
+    "CATARACTS"
+  ],
+  "methods": [
+    [
+      "Fixed Signs",
+      "In a crowded corridor, a sign can be easy to miss."
+    ],
+    [
+      "Mobile Navigation",
+      "A phone can reroute a walk, but it may be charging back in the resident’s room."
+    ],
+    [
+      "Wearable Devices",
+      "Some residents leave trackers behind because wearing one feels like being watched."
+    ],
+    [
+      "Voice Assistants",
+      "Echoes can make spoken directions hard to follow for residents with hearing loss."
+    ],
+    [
+      "Tactile Paving & Floor Tiles",
+      "Raised paving warns of hazards. Contrasting tiles mark a route. Both are fixed and can be costly to retrofit. Raised surfaces can also make wheelchair travel harder."
+    ]
+  ],
+  "compare": "How the options compare",
+  "table": [
+    [
+      "Feature",
+      "Sign",
+      "Mobile",
+      "Wearable",
+      "Voice",
+      "Floor",
+      "Summary"
+    ],
+    [
+      "Cognitive Effort",
+      "High",
+      "Extreme",
+      "Low",
+      "Medium",
+      "Low",
+      "Floor & wearables take less effort"
+    ],
+    [
+      "Non-Intrusiveness",
+      "High",
+      "Low",
+      "Low",
+      "Low",
+      "Medium",
+      "Signs are the least intrusive"
+    ],
+    [
+      "Real-time Adaptability",
+      "None",
+      "Yes",
+      "None",
+      "Yes",
+      "None",
+      "Mobile and voice can adapt"
+    ],
+    [
+      "Physical Burden",
+      "None",
+      "High",
+      "Medium",
+      "None",
+      "None",
+      "Phones and wearables add gear"
+    ],
+    [
+      "Emotional Dignity",
+      "High",
+      "Medium",
+      "Low",
+      "Medium",
+      "High",
+      "Signs and floor cues are discreet"
+    ]
+  ],
+  "profile": [
+    "About Interviewees",
+    "Grandma, 81",
+    "Walks independently and stays up to help Grandpa at night.",
+    "Grandpa, 87",
+    "Still unsteady after surgery for a brain bleed at Lunar New Year."
+  ],
+  "question": [
+    "Question",
+    "Could dim lighting guide Grandpa to the bathroom without waking Grandma?"
+  ],
+  "day": [
+    "A day with Grandpa and Grandma",
+    "07:00–08:00",
+    "Get up and\nhave breakfast",
+    "11:00",
+    "Lunch at the canteen.\nBring dinner back.",
+    "After lunch",
+    "Go back to their\nroom for a nap",
+    "Around 17:00",
+    "Finish dinner\nin their room",
+    "18:00–19:00",
+    "Grandpa goes to bed.\nGrandma stays up.",
+    "22:30",
+    "Grandma walks Grandpa to\nthe bathroom, then goes to bed.",
+    "Later that night",
+    "Grandpa makes more trips\nto the bathroom."
+  ],
+  "interview": [
+    "Ideas Received",
+    "Grandpa, how has the walk to the dining hall changed?",
+    "“I know the way. Since the surgery, I’ve been a bit wobbly, so I take it slow and watch where I step.”",
+    "Grandma, when do you usually go to bed?",
+    "“Grandpa goes to bed around six or seven. I stay up till half past ten, walk Grandpa to the bathroom, then go to bed myself.”",
+    "Grandpa, where would a little light help at night?",
+    "“Just by my feet. I want to see where I’m stepping when I get up. Grandma’s still asleep, so there’s no need to light up the room.”"
+  ],
+  "basis": [
+    [
+      "Vision in low light",
+      "Older adults may have difficulty seeing edges in dim light. The proposed night test uses warm light at 2700 K and a high-contrast floor marker (Owsley, 2011, IES RP-28-20)."
+    ],
+    [
+      "Spatial memory",
+      "A resident may remember the destination but forget a turn. A continuous line of light keeps the route visible at junctions (Marquardt, 2011)."
+    ],
+    [
+      "40 Hz light research",
+      "Iaccarino et al. (2016) studied the effects of 40 Hz light on brain activity and amyloid deposits in mice. The study does not establish a benefit for residents with memory loss."
+    ],
+    [
+      "Indoor positioning",
+      "Ultra-wideband (UWB) ranging estimates distances to fixed anchors. The target is a position error below 30 cm where residents need to turn."
+    ]
+  ],
+  "figure": "Figure 2. (a) Line of sight (LOS) and (b) non-line of sight (NLOS).",
+  "goals": [
+    [
+      "Direction at junctions",
+      "Reading a map means matching it to the corridor. A projected arrow marks the turn on the floor, just ahead of the resident’s feet."
+    ],
+    [
+      "Warnings before level changes",
+      "Warm light moving along the wall sets the walking pace. It turns amber before a ramp or step, giving residents time to slow down."
+    ],
+    [
+      "Screenless guidance",
+      "A wearable tag triggers lights along the route. Residents can follow them without checking a screen, and the corridor needs no camera."
+    ],
+    [
+      "40 Hz light feasibility",
+      "Any potential cognitive benefit remains unproven for residents. The 40 Hz concept requires separate comfort and safety testing before use in a care home."
+    ]
+  ],
+  "studies": [
+    [
+      "Nighttime sign legibility",
+      "Compare three signs in the same dim corridor. Record how far away each arrow is legible and how harsh the light feels."
+    ],
+    [
+      "Comfort at matched illuminance",
+      "Test five color temperatures with the same lamp, keeping measured illuminance constant. Begin at 2700 K for the night route."
+    ],
+    [
+      "Indoor UWB ranging",
+      "Compare the Find My reading with a tape measure. Record the distance error and whether the direction arrow appears."
+    ]
+  ],
+  "studyNotes": [
+    [
+      "Unlit sign",
+      "LED display",
+      "Projected sign · sketch",
+      "Sign mockups and projection sketch. Matched corridor photos are pending.",
+      "Restrooms",
+      "Meeting rooms",
+      "Restrooms",
+      "Meeting rooms"
+    ],
+    [
+      "Self-rating (1–5)",
+      "Comfort\nFloor visibility\nLight spill at the bed",
+      "Visibility target of 4/5 or higher",
+      "Color temperature reference",
+      "Mentens et al. (2025) found no clear preference from 3000 to 5000 K in low light."
+    ],
+    [
+      "Tape marks",
+      "0.5 m, 1 m, 2 m, 3 m",
+      "Run three trials per distance. Repeat one distance with an obstruction.",
+      "iPhone and AirTag trial photos"
+    ]
+  ],
+  "system": [
+    [
+      "A. Light along the route",
+      "Warm 2700 K LEDs run along the baseboard. At junctions, ceiling projectors or 8 × 8 LED arrays display arrows that move at walking pace and turn amber before steps, ramps or sharp bends."
+    ],
+    [
+      "B. A screenless wearable",
+      "A bracelet or pendant carries a UWB tag that communicates with fixed anchors. If a resident pauses at a junction or takes a wrong turn, the nearest projector indicates the way forward."
+    ],
+    [
+      "C. Local processing and privacy",
+      "The building controller processes position data locally and discards it after use. It filters small variations in stride to keep the arrow steady during short steps and pauses."
+    ]
+  ],
+  "trigger": [
+    "Corridor trigger",
+    "Outside zone",
+    "OFF",
+    "Inside zone",
+    "ON",
+    "Wearable tag",
+    "Fixed anchor",
+    "Floor arrows",
+    "The arrows switch on when the tag enters the trigger zone."
+  ],
+  "blueLabels": [
+    "DAYLIGHT INDEX",
+    "SERVICE TYPE",
+    "PHYSICAL SETTING",
+    "USER TASK",
+    "ONSTAGE\nCONTACT\nPOINTS",
+    "BACKSTAGE\nCONTACT\nPOINTS",
+    "SUPPORT\nPROCESSES"
+  ],
+  "services": [
+    "Light Sign",
+    "Live Position",
+    "Health Check",
+    "Wake-up Light",
+    "Route Lighting",
+    "Cognitive Aid",
+    "Emotional Support"
+  ],
+  "blueprint": [
+    [
+      [
+        "Private Bedroom",
+        "Public Streets\nCommunity Park",
+        "Private Bedroom",
+        "Community Center\nActivity Rooms"
+      ],
+      [
+        "Waking Up",
+        "Going Out\nPark / Grocery",
+        "Noon Rest",
+        "Going Out\nLeisure"
+      ],
+      [
+        "Radar detects movement. The UWB tag helps locate the resident as warm light fades in.",
+        "Daylight sensors adjust contrast. UWB anchors track position locally along the route.",
+        "The room hub closes the blinds and dims the lights. Mattress sensors detect rest.",
+        "Projectors adapt to daylight. Local sensors check for changes in gait."
+      ],
+      [
+        "Check fall risk. Keep emergency staff on call and encrypt local records.",
+        "Check outdoor sensors and manage projector power.",
+        "Schedule power use and recalibrate room sensors.",
+        "Service outdoor hardware and update gait models."
+      ]
+    ],
+    [
+      [
+        "Shared Lounges\nPublic Plazas",
+        "Private Bedroom",
+        "Room Corridor",
+        "Private Bedroom"
+      ],
+      [
+        "Socializing",
+        "Going to Sleep",
+        "Midnight Wake-up",
+        "Back to Sleep"
+      ],
+      [
+        "Radar detects changes in movement. Lounge lights fade to warm amber.",
+        "Lights fade over 30 minutes. The room switches to night monitoring.",
+        "Bed sensors activate a 2700 K path. The tag indicates which side of the bed to light.",
+        "Once the resident is back in bed, the lights dim or switch off."
+      ],
+      [
+        "Adjust individual settings and filter overlapping signals.",
+        "Delete raw logs and retain daily summaries.",
+        "Alert on-duty staff and connect to emergency dispatch.",
+        "Check night logs for privacy and run diagnostics."
+      ]
+    ]
+  ],
+  "hardware": [
+    [
+      "Projection Matrix",
+      "At a junction, a ceiling projector casts an arrow just ahead of the resident. It follows their pace and fades after the turn. The 40 Hz concept is still under study."
+    ],
+    [
+      "UWB Bracelet",
+      "Fixed anchors pick up the bracelet’s signal. A local controller selects nearby lights and projectors, then discards the position data. The target is less than 30 cm of error."
+    ],
+    [
+      "Baseboard Lighting",
+      "A moving strip of 2700 K light sets the walking pace. As a resident approaches a step or ramp, the light turns amber to signal a change in level."
+    ]
+  ],
+  "scenes": [
+    [
+      "Getting Up in the Morning",
+      "As a resident sits up, warm light gradually illuminates the floor beside the bed before the first step."
+    ],
+    [
+      "Finding the Turn",
+      "When a resident pauses at a junction, arrows appear on the floor just ahead of their feet to mark the turn."
+    ],
+    [
+      "Approaching a Ramp",
+      "Before the ramp, the light changes from warm white to amber to give residents time to slow down."
+    ],
+    [
+      "In the Shared Lounge",
+      "A strip of light traces the walls so residents can see the room’s edges as they move between seats."
+    ],
+    [
+      "A Trip to the Bathroom at Night",
+      "Low lighting marks the route from the bed to the bathroom while the rest of the room stays dim."
+    ],
+    [
+      "Hardware Integration",
+      "The bracelet and UWB anchors locate the resident. Baseboard lighting marks the route, and a ceiling projector indicates each turn."
+    ]
+  ]
+}

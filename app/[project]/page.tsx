@@ -1,5 +1,6 @@
 import {notFound} from 'next/navigation'
 import Stories from './Stories'
+import Lightly from './Lightly'
 import './case.css'
 
 import {projects} from '../projects'
@@ -20,6 +21,7 @@ export default async function CasePage({params}:Props){
   const index=projects.findIndex(([slug])=>slug===project)
   if(index<0)notFound()
   if(index<2)return <Stories still={index===1}/>
+  if(project==='lightly')return <Lightly/>
   const [,name,kind,intro]=projects[index]
   const [next,nameNext,kindNext]=projects[(index+1)%projects.length]
   const pages=chapters[project]

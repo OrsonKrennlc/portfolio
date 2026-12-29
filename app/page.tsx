@@ -3,7 +3,7 @@
 import {useState,type CSSProperties} from 'react'
 import {projects,base,pages} from './projects'
 
-const number = (i:number) => String(i+1).padStart(2,'0')
+const number = (i:number) => String(i).padStart(2,'0')
 const email = 'junyangshen@hotmail.com'
 
 function Arrow({down=false}) {
@@ -24,15 +24,15 @@ export default function Home(){
         <nav><a href="#work">Work<sup>{number(projects.length)}</sup></a><a href="#about">About</a><a href={'mailto:'+email}>Contact <Arrow/></a></nav>
       </header>
       <div className="stage">
-        <div className={pages?'deck duo':'deck'} onMouseLeave={()=>setHover(null)}>
+        <div className={pages?'deck trio-deck':'deck'} onMouseLeave={()=>setHover(null)}>
           {projects.map(([slug,title],i)=><a href={base+'/'+slug+'/'} key={title} className="print"
-            style={{'--n':pages?(i-.5)*1.7:i-2.5,'--lift':pages?0:Math.pow(i-2.5,2)} as CSSProperties}
+            style={{'--n':pages?(i-1)*1.55:i-2.5,'--lift':pages?Math.pow(i-1,2):Math.pow(i-2.5,2)} as CSSProperties}
             aria-label={'Preview '+title} onMouseEnter={()=>setHover(i)}
             onFocus={()=>setHover(i)} onBlur={()=>setHover(null)}>
               <img src={base+'/'+i+'.webp'} alt=""/>
           </a>)}
         </div>
-        <span className="caption">{hover===null?'':number(hover)+' / '+projects[hover][0]}</span>
+        <span className="caption">{hover===null?'':number(hover+1)+' / '+projects[hover][0]}</span>
       </div>
       <h1><svg viewBox="0 0 1200 164" role="img" aria-label="Portfolio">
         <text x="-8" y="134" textLength="1200" lengthAdjust="spacingAndGlyphs">[PORTFOLIO]</text>
@@ -46,7 +46,7 @@ export default function Home(){
       <div className={grid?'gallery':'index'} key={String(grid)}>
         {projects.map(([slug,title,kind],i)=><a href={base+'/'+slug+'/'} key={title}>
           <span className="picture"><img src={base+'/'+i+'.webp'} alt=""/></span>
-          <span className="num">{number(i)}</span><strong>{title}</strong><span className="kind">{kind}</span><Arrow/>
+          <span className="num">{number(i+1)}</span><strong>{title}</strong><span className="kind">{kind}</span><Arrow/>
         </a>)}
       </div>
     </section>

@@ -1,4 +1,4 @@
-import {base,pages} from '../projects'
+import {base} from '../projects'
 import data from './story.json'
 import sizes from './sizes.json'
 import {Rail,Flow,Swatches} from './Controls'
@@ -21,13 +21,13 @@ function art(file:string,alt:string,wide=false){
 }
 
 export default function Stories({still}:{still:boolean}){
-  const links=<div className="ends"><a href={base+"/#work"}>←　All works</a><a href={base+(still?(pages?'/roamline/':'/lightly/'):'/stillhere/')}>Next　→</a></div>
+  const links=<div className="ends"><a href={base+"/#work"}>←　All works</a><a href={base+(still?'/lightly/':'/stillhere/')}>Next　→</a></div>
   return <main className={'folio '+(still?'sh':'rm')}>
     <Rail labels={still?here:roam}/>
     <section id="overview">
       {links}
       <div className="opening">
-        <small>{still?'02　 /　 Wearable device':'01　 /　 Travel app'}</small>
+        <small>{still?'Wearable device':'Travel app'}</small>
         <h1><img src={still?base+'/stories/sh0-7.webp':base+'/stories/rm-mountain.webp'} alt={still?'Stillhere':'Roamline'}/></h1>
         <p>{data.intro[Number(still)]}</p>
       </div>

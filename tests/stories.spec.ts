@@ -4,9 +4,15 @@ test.use({channel:"chrome",viewport:{width:1920,height:1080},deviceScaleFactor:1
 
 test('home content stays inside the same safe area',async({page})=>{
   await page.goto((process.env.PORTFOLIO_URL||'http://127.0.0.1:3212')+'/')
+  await expect(page.locator('.gallery a[href$="/lightly/"]')).toHaveCount(1)
+  const count=String(await page.locator('.gallery a').count()).padStart(2,'0')
+  await expect(page.locator('.toolbar sup')).toHaveText(count)
+  await expect(page.locator('header sup')).toHaveText(count)
+  await expect(page.locator('.bar')).toContainText('01 — '+count)
   await page.evaluate(()=>document.fonts.ready)
   for(const width of [1920,2560,1440,390]){
     await page.setViewportSize({width,height:1080})
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(width)
     for(const selector of ['header','.hero h1 svg','.bar','.toolbar','.gallery','footer']){
       const rect=await page.locator(selector).boundingBox()
       expect(rect!.width).toBeCloseTo(width*(width > 760 ? .75 : .92),0)
@@ -20,7 +26,7 @@ for(const scale of [1,1.25,1.5,1.75,2]){
     const width=Math.round(1920/scale)
     const page=await browser.newPage({viewport:{width,height:Math.round(898/scale)},deviceScaleFactor:scale,reducedMotion:'reduce'})
     try{
-      for(const slug of ['','roamline/','stillhere/']){
+      for(const slug of ['','roamline/','stillhere/','lightly/']){
         await page.goto((process.env.PORTFOLIO_URL||'http://127.0.0.1:3212')+'/'+slug)
         await page.evaluate(()=>document.fonts.ready)
         const selectors=slug?['#overview .ends','.folio>.ends','.folio>section:nth-of-type(2) h2']:['header','.hero h1 svg','.gallery','footer']
@@ -35,7 +41,7 @@ for(const scale of [1,1.25,1.5,1.75,2]){
   })
 }
 
-for(const slug of ['roamline','stillhere']){
+for(const slug of ['roamline','stillhere','lightly']){
   test(slug+' at 1080p',async({page},info)=>{
     const errors:string[]=[]
     page.on('pageerror',error=>errors.push(error.message))
@@ -58,7 +64,7 @@ for(const slug of ['roamline','stillhere']){
     }
     await expect(page.locator('#overview a')).toHaveCount(2)
     const rail=page.locator('.rail')
-    const count=slug==='roamline'?14:13
+    const count=slug==='roamline'?14:slug==='lightly'?11:13
     await expect(rail.locator('a')).toHaveCount(count)
     for(const link of await rail.locator('a').all()){
       await link.hover()
@@ -82,6 +88,19 @@ for(const slug of ['roamline','stillhere']){
       await shot('demo')
       await create.click()
       await expect(frame.getByText('Choose a start date.')).toBeVisible()
+    }else if(slug==='lightly'){
+      await page.locator('.vision button').first().press('Enter')
+      await expect(page.locator('.vision [aria-pressed=true]')).toHaveCount(3)
+      await page.locator('.methods>div').first().focus()
+      await expect(page.locator('table .lit')).toHaveCount(6)
+      await page.getByRole('button',{name:'22:30'}).focus()
+      await expect(page.locator('.answers .lit')).toContainText('half past ten')
+      await page.locator('.trigger button').first().press('ArrowLeft')
+      await expect(page.locator('.trigger button').first()).toHaveAttribute('aria-pressed','true')
+      await page.locator('.bp-col').last().focus()
+      await expect(page.locator('.bp-col.lit')).toContainText('Back to Sleep')
+      await page.locator('.band').focus()
+      await expect(page.locator('.hardware .lit')).toContainText('UWB Bracelet')
     }else{
       await page.locator('#prototype').evaluate(e=>e.scrollIntoView({block:'center'}))
       for(const [mode,signal,response] of [['Worn','Ping','Vibration preview'],['Docked','Heart','Light and tone']]){

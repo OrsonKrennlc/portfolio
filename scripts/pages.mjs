@@ -12,7 +12,7 @@ for(const name of readdirSync('out/_next/static/chunks')){
 }
 writeFileSync('out/.nojekyll','\n')
 const files=readdirSync('out',{recursive:true}).map(s=>s.replaceAll('\\','/')).filter(s=>
-  /^(?:_next\/|__next\.|index\.|404\.html|\.nojekyll|roamline\/|stillhere\/|[01]\.webp|grain\.svg|roamline-demo\/|stories\/|cases\/(?:1489-[12]|4749-[15])\.webp)/.test(s)
+  /^(?:_next\/|__next\.|index\.|404\.html|\.nojekyll|roamline\/|stillhere\/|lightly\/|[012]\.webp|grain\.svg|roamline-demo\/|stories\/|cases\/(?:1489-[12]|4749-[15])\.webp)/.test(s)
   &&statSync('out/'+s).isFile())
 writeFileSync('out/pages-files.json',JSON.stringify(files))
 for(const file of files)cpSync('out/'+file,'out/site/'+file)

@@ -1,0 +1,125 @@
+@font-face{font-family:'Nico Moji';src:url('../NicoMoji-Regular.ttf') format('truetype');font-display:swap}
+.folio.ly{--tone:#d7fbbc;--green:#7fee64;--line:#335337;--gap:clamp(36px,4vw,88px);font:400 clamp(16px,1.2vw,26px)/1.48 'Noto Sans',sans-serif;background:#040e04;color:#bad8ad}
+.folio.ly section,.folio.ly #overview{background:radial-gradient(ellipse 74% 92% at 0 0,#122806,transparent),radial-gradient(ellipse 80% 70% at 90% 100%,#032508,transparent),#010602}
+.ly .ends{color:var(--tone);border-color:var(--line);font-family:Inter,sans-serif}
+.ly>.ends{border-top-color:var(--line)}
+.ly .rail span{color:#092409}
+.ly .rail a{color:var(--green)}
+.ly #overview{display:flex;flex-direction:column;color:var(--tone);font-family:'Noto Sans',sans-serif}
+.ly-hero{display:grid;flex:1;grid-template-columns:42% 58%;align-items:center;padding-bottom:9%}
+.ly-hero h1{margin:3vw 0}
+.ly-hero h1,.ly-grid>img,.ly .basis img,.methods img,.study-row>div:last-child,.system>div:first-child{mix-blend-mode:lighten}
+.ly-hero small,.ly small{font:400 .8em/1.45 'Kode Mono',monospace}
+.ly h2{font:400 clamp(32px,2.85vw,72px)/1.16 'Nico Moji',sans-serif;color:var(--green);letter-spacing:0}
+.ly h3{font:700 1.28em/1.32 Kodchasan,sans-serif;color:var(--tone);margin-bottom:.6em}
+.ly strong{font:700 1em/1.4 Kodchasan,sans-serif;letter-spacing:0;color:var(--tone)}
+.ly-grid,.ly .profiles,.ly .hardware{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap);align-items:center}
+.ly :focus-visible{outline:2px solid var(--green);outline-offset:4px}
+.ly .vision,.ly .opportunity,.ly .goal+.goal,.ly .study-row+.study-row,.ly .system{margin-top:var(--gap);padding-top:var(--gap);border-top:1px solid var(--line)}
+.vision{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;margin-bottom:var(--gap)}
+.vision button{display:grid;text-align:center;justify-items:center;gap:1em;color:var(--tone);font:400 .9em 'Kode Mono',monospace;cursor:zoom-in}
+.vision span{width:85%;overflow:hidden;border-radius:14px}
+.vision img{transform-origin:inherit}
+.vision button[aria-pressed=true] img{transform:scale(1.85)}
+.methods{margin-bottom:var(--gap);align-items:start}
+.methods>div{display:grid;grid-template-columns:min(9vw,185px) 1fr;gap:1.6vw;align-items:center}
+.methods>div:last-child{grid-column:1/-1}
+.ly-scroll{overflow-x:auto;scrollbar-color:#7fee64 #183318}
+.ly table{width:100%;border-collapse:collapse;font-size:.84em;min-width:920px}
+.ly :is(td,th){padding:1em .65em;text-align:left;background:#0c200e;border-bottom:1px solid #345636}
+.ly th{background:#22482a;color:var(--tone)}
+.ly tr>:first-child{position:sticky;left:0}
+.ly .lit,.ly .lit :is(strong,h3),.methods>div:is(:hover,:focus) h3{color:var(--green)}
+.ly table .lit{background:#35582a}
+.ly .profiles{grid-template-columns:2fr 1fr;align-items:start}
+.ly .profiles .ly-grid{align-items:start;gap:2vw}
+.ly .day,.ly .trigger{background:#0b170b;border:1px solid var(--line);padding:2.3vw;border-radius:20px;margin:var(--gap) 0}
+.day ol{display:grid;grid-template-columns:repeat(4,1fr);row-gap:2em;padding:0;list-style:none}
+.day li{position:relative;border-top:2px solid var(--green);padding:1em .5em 0 0;font-size:.9em}
+.day li:before{content:'';width:12px;height:12px;background:var(--green);border-radius:50%;position:absolute;top:-7px;left:0}
+.day li:nth-child(5){grid-area:2/4}
+.day li:nth-child(6){grid-area:2/2/3/4}
+.day li:nth-child(4):after{content:'';position:absolute;top:-2px;left:100%;height:calc(100% + 2em);width:1.5vw;border:2px solid var(--green);border-left:0;border-radius:0 2em 2em 0}
+.day button{color:#ffcf73;font:700 1.45em Kodchasan}
+.ly .answers>div>div{margin-top:1em}
+.ly .answers img{border-radius:20px}
+.ly .basis,.ly .scenes{align-items:start}
+.basis>div>div+div,.system>div:first-child{display:flex;justify-content:center;gap:6%;margin:1em auto}
+.basis img,.system img{width:42%;max-height:16em;margin:1em auto}
+.goal:nth-of-type(even)>img{order:-1}
+.ly .study-row{grid-template-columns:1fr 2fr}
+.study-row>div:last-child{position:relative}
+.study-row span{position:absolute;top:0;width:32%;height:72%}
+.study-row span:hover{outline:2px solid var(--green)}
+.principle+.principle{margin-top:2em}
+.ly .system{grid-template-columns:2fr 3fr}
+.ly .trigger{margin:0}
+.trigger>div{display:flex;gap:1em;margin:1em 0}
+.trigger button{flex:1;flex-wrap:wrap;justify-content:space-between;font-size:.85em}
+.trigger button span{width:100%;padding:.7em 0;text-align:center;border-block:1px solid;color:#678066}
+.trigger button[aria-pressed=true],.trigger button[aria-pressed=true] span{color:var(--green)}
+.trigger p{margin-top:1em;font-size:.9em}
+.ly .ly-scroll+.ly-scroll{margin-top:var(--gap)}
+.blueprint{display:grid;grid-template-columns:1.7fr repeat(4,1fr);gap:7px;min-width:980px;font:400 clamp(14px,1vw,22px)/1.4 'Kode Mono',monospace}
+.blueprint>div:nth-child(-n+2){grid-column:1/-1;display:grid;grid-template-columns:1.7fr 4fr;text-align:right;gap:1em;align-items:center}
+.blueprint i{height:5px;background:linear-gradient(90deg,#435e92,#fffbd7)}
+.ly-scroll+.ly-scroll .daylight i{transform:scaleX(-1)}
+.blueprint .types i{background:repeating-linear-gradient(90deg,#fdd995 0 25%,#69dbc2 25% 50%)}
+.bp-labels,.bp-col{grid-row:span 5;display:grid;grid-template-rows:subgrid;text-align:center}
+.bp-labels{position:sticky;left:0;z-index:1;background:#061506;color:var(--tone);font-family:Inter,sans-serif}
+.blueprint :is(.bp-labels,.bp-col)>*{display:grid;place-items:center;min-height:5em;padding:.85em .5em;background:#102b19;border-radius:6px;margin:0}
+.blueprint .bp-labels>div{grid-template-columns:1fr 1.25fr;gap:.35em}
+.blueprint .bp-col>div,.bp-labels>div>div{display:grid;grid-template-rows:repeat(7,1.85em);gap:.4em;width:100%;place-items:stretch;padding-inline:0}
+.blueprint .bp-col>p{text-align:left;align-items:start;overflow-wrap:anywhere}
+.blueprint .bp-col.lit>*{background:#214929}
+.service{display:grid;align-items:center;border-radius:5px;color:#021807;font-size:.78em}
+.s0{background:#95e679}.s1{background:#52cfae}.s2{background:#97bd99}.s3{background:#ffeba0}.s4{background:#ffcd66}.s5{background:#85c7dc}.s6{background:#f2a288}
+.ly .hardware{grid-template-columns:64% 34%;gap:2%}
+.hardware>div:first-child{position:relative}
+.hardware>div:first-child>img{width:80.2%}
+.hardware button{position:absolute;display:block}
+/* Figma exports each callout with a black matte. Keep the original contrast inside the disc. */
+.hardware button img:first-child{mix-blend-mode:lighten}
+.hardware button img+img{position:absolute;inset:0;clip-path:var(--disc)}
+.projector{--disc:ellipse(21% 49.7% at 53.5% 50%)}
+.band{--disc:ellipse(18.35% 43.7% at 54% 43.9%)}
+.strip{--disc:ellipse(27.8% 36.2% at 42.8% 63.7%)}
+.hardware .projector{left:41.8%;top:3.1%;width:58.2%}
+.hardware .band{left:33.3%;top:31.6%;width:66.7%}
+.hardware .strip{left:56%;top:62.6%;width:44%}
+.hardware button[aria-pressed=true] img+img{filter:brightness(1.35)}
+.hardware>div:last-child{align-self:stretch;display:grid;grid-template-rows:repeat(3,1fr);align-items:center;font-size:.94em}
+.ly .scenes img{margin-bottom:1.3em}
+@media(prefers-reduced-motion:no-preference){
+  @supports(animation-timeline:view()){
+    .goal:nth-of-type(-n+2)>img{animation:light-cue linear both;animation-timeline:view();animation-range:entry 15% entry 90%}
+    @keyframes light-cue{from{filter:brightness(.65)}to{filter:brightness(1)}}
+  }
+}
+@media(max-width:1150px){
+  .ly .hardware{grid-template-columns:54% 44%}
+  .ly .profiles,.ly .study-row,.ly .system{grid-template-columns:1fr}
+  .ly .answers img{max-width:490px}
+  .ly .methods{grid-template-columns:1fr}
+  .ly .day{padding:26px}
+}
+@media(max-width:760px){
+  .ly-hero,.ly .ly-grid,.ly .hardware{grid-template-columns:1fr}
+  .ly-hero{align-content:center;gap:42px}
+  .ly-hero h1{margin:30px 0}
+  .ly h2{overflow-wrap:anywhere;margin-bottom:30px}
+  .ly .vision{gap:5px}
+  .vision span{width:100%}
+  .vision button{font-size:.7em;align-content:end}
+  .methods>div{grid-template-columns:19vw 1fr;gap:16px}
+  .day ol{display:block}
+  .day li{border-top:0;border-left:2px solid var(--green);padding:0 0 1.5em 1.4em}
+  .day li:before{left:-7px;top:4px}
+  .day li:nth-child(4):after{display:none}
+  .goal:nth-of-type(even)>img{order:0}
+  .ly .hardware{gap:2em}
+  .hardware>div:last-child{gap:1.5em}
+  .ly .trigger{padding:16px}
+  .ly .bp-labels{position:static}
+}
+
