@@ -1,6 +1,9 @@
 @font-face{font-family:'Nico Moji';src:url('../NicoMoji-Regular.ttf') format('truetype');font-display:swap}
 .folio.ly{--tone:#d7fbbc;--green:#7fee64;--line:#335337;--gap:clamp(36px,4vw,88px);font:400 clamp(16px,1.2vw,26px)/1.48 'Noto Sans',sans-serif;background:#040e04;color:#bad8ad}
-.folio.ly::before{background:radial-gradient(ellipse 74% 92% at 0 0,#122806,transparent),radial-gradient(ellipse 80% 70% at 90% 100%,#032508,transparent),#010602}
+.folio.ly::before{
+  background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),url(../../public/lightly/backdrop.webp) center 11.24%/100% 200% no-repeat,#000;
+  background-blend-mode:normal,hard-light,normal;
+}
 .folio.ly #overview{background:transparent}
 .ly .ends{color:var(--tone);border-color:var(--line);font-family:Inter,sans-serif}
 .ly>.ends{border-top-color:var(--line)}
@@ -109,9 +112,9 @@
   .ly-hero{align-content:center;gap:42px}
   .ly-hero h1{margin:30px 0}
   .ly h2{overflow-wrap:anywhere;margin-bottom:30px}
-  .ly .vision{gap:5px}
+  .ly .vision{gap:8px;grid-template-columns:repeat(3,minmax(0,1fr))}
   .vision span{width:100%}
-  .vision button{font-size:.7em;align-content:end}
+  .vision button{font-size:clamp(11px,3vw,14px);align-content:end;align-items:end;grid-template-rows:2.9em auto}
   .methods>div{grid-template-columns:19vw 1fr;gap:16px}
   .day ol{display:block}
   .day li{border-top:0;border-left:2px solid var(--green);padding:0 0 1.5em 1.4em}

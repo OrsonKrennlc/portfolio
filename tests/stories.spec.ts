@@ -2,6 +2,27 @@ import {test,expect} from '@playwright/test'
 
 test.use({channel:"chrome",viewport:{width:1920,height:1080},deviceScaleFactor:1,reducedMotion:'reduce'})
 
+test('mobile Pages export keeps project styles when external CSS is unavailable',async({page})=>{
+  test.skip(!process.env.PORTFOLIO_URL?.endsWith('/portfolio'),'Static Pages build only')
+  await page.setViewportSize({width:393,height:852})
+  await page.route('**/*.css',route=>route.abort())
+  for(const slug of ['stillhere','lightly']){
+    await page.goto(process.env.PORTFOLIO_URL+'/'+slug+'/')
+    const background=await page.locator('.folio').evaluate(el=>{
+      const style=getComputedStyle(el,'::before')
+      return [style.position,style.backgroundImage]
+    })
+    expect(background[0]).toBe('fixed')
+    expect(background[1]).toContain(slug==='lightly'?'backdrop.':'sh-paper.')
+    if(slug==='lightly'){
+      const photos=await page.locator('.vision img').evaluateAll(nodes=>nodes.map(n=>n.getBoundingClientRect()))
+      expect(photos).toHaveLength(3)
+      expect(new Set(photos.map(r=>Math.round(r.y))).size).toBe(1)
+      expect(photos.every(r=>r.width<130&&r.left>0&&r.right<393)).toBe(true)
+    }
+  }
+})
+
 test('home content stays inside the same safe area',async({page})=>{
   await page.goto((process.env.PORTFOLIO_URL||'http://127.0.0.1:3212')+'/')
   await expect(page.locator('.gallery a[href$="/lightly/"]')).toHaveCount(1)

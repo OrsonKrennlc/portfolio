@@ -6,7 +6,7 @@
 /* One viewport layer under the scrolling content. Opaque sections cover it locally. */
 .folio:is(.sh,.ly){isolation:isolate}
 .folio:is(.sh,.ly)::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none}
-.folio.sh::before{background:url(/stories/sh-paper.webp) center/cover no-repeat}
+.folio.sh::before{background:url(../../public/stories/sh-paper.webp) center/cover no-repeat}
 .folio p{max-width:56em;white-space:pre-line}
 .folio p+p,.folio img+p,.folio p+img,.folio p+strong{margin-top:1em}
 .folio h2{font:400 clamp(38px,4vw,68px)/1.1 "Marcellus SC",serif;margin:0 0 4vw}
@@ -22,7 +22,7 @@
 .rail a:is(:hover,:focus-visible,[aria-current]):after{width:34px;height:3px;opacity:1}
 .rail span{position:absolute;right:100%;padding:7px 14px;border-radius:20px;background:var(--tone);color:white;white-space:nowrap;visibility:hidden;font:500 16px Jost,sans-serif}
 .rail a:is(:hover,:focus-visible) span{visibility:visible}
-.folio #overview{position:relative;padding:0 var(--pad);min-height:max(100svh,46vw,610px);background:#f9f4e1 url(/stories/rm-bg.webp) center bottom/100% 100% no-repeat;font:400 clamp(18px,1.46vw,32px)/1.38 Jost,sans-serif}
+.folio #overview{position:relative;padding:0 var(--pad);min-height:max(100svh,46vw,610px);background:#f9f4e1 url(../../public/stories/rm-bg.webp) center bottom/100% 100% no-repeat;font:400 clamp(18px,1.46vw,32px)/1.38 Jost,sans-serif}
 .folio .ends{display:flex;justify-content:space-between;padding:min(1.9vw,31px) 0;border-bottom:1px solid #092f4040;font:500 clamp(17px,1.4vw,23px)/1.4 Jost,sans-serif}
 .folio>.ends{margin:0 var(--pad);border-top:1px solid #092f4040;border-bottom:none}
 .opening{position:absolute;top:28%;left:var(--pad);width:calc(var(--content) * .564)}
@@ -31,7 +31,7 @@
 @media(max-width:1150px){.rm .opening p{white-space:normal;width:94%}}
 .folio .coverPhone{position:absolute;left:calc(50% + var(--content) * .298);top:54.5%;translate:-50% -50%;width:min(22vw,357px,37.65svh);clip-path:inset(1% 2.25% round 20% / 10%)}
 .sh #overview{background:#f1e6e0}
-.sh #overview:before{content:"";position:absolute;inset:21% 0 0 38.6%;background:linear-gradient(to right,#f1e6e0,transparent 31%),linear-gradient(#f1e6e0,transparent 27%),url(/stories/sh-bg.webp) center/cover}
+.sh #overview:before{content:"";position:absolute;inset:21% 0 0 38.6%;background:linear-gradient(to right,#f1e6e0,transparent 31%),linear-gradient(#f1e6e0,transparent 27%),url(../../public/stories/sh-bg.webp) center/cover}
 @media(min-width:761px){
   .sh #overview:before{left:40.36%;right:9.11%;top:auto;height:min(79%,37.3vw);background-size:100% 100%,100% 100%,contain;background-repeat:no-repeat;background-position:bottom;mask-image:linear-gradient(to left,transparent,#000 9%)}
 }
@@ -126,7 +126,7 @@
 .folio{--pad:6vw}
 .folio .ends{padding:20px 0}
 .folio #overview{min-height:max(100svh,810px);background-size:auto 65%}
-.sh #overview:before{inset:48% 0 0;background:linear-gradient(#f1e6e0,transparent 24%),url(/stories/sh-bg.webp) center/cover}
+.sh #overview:before{inset:48% 0 0;background:linear-gradient(#f1e6e0,transparent 24%),url(../../public/stories/sh-bg.webp) center/cover}
 .folio .opening{width:85%;top:13%;font-size:19px}
 .folio .opening p{white-space:normal;width:100%}
 .sh .opening p{white-space:pre-line}
