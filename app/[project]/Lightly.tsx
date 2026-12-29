@@ -1,7 +1,7 @@
 'use client'
 
 import {useState} from 'react'
-import {base,pages} from '../projects'
+import {base} from '../projects'
 import {Rail} from './Controls'
 import d from './lightly.json'
 import '@fontsource/kodchasan/latin-700.css'
@@ -113,7 +113,7 @@ function Hardware(){
 
 export default function Lightly(){
   const links=<div className="ends"><a href={base+'/#work'}>←　All works</a>
-    <a href={base+(pages?'/roamline/':'/non-places/')}>Next　→</a></div>
+    <a href={base+'/non-places/'}>Next　→</a></div>
   return <main className="folio ly">
     <Rail labels={labels}/>
     <section id="overview">{links}<div className="ly-hero">

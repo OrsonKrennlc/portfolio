@@ -24,9 +24,9 @@ export default function Home(){
         <nav><a href="#work">Work<sup>{number(projects.length)}</sup></a><a href="#about">About</a><a href={'mailto:'+email}>Contact <Arrow/></a></nav>
       </header>
       <div className="stage">
-        <div className={pages?'deck trio-deck':'deck'} onMouseLeave={()=>setHover(null)}>
+        <div className={pages?'deck four-deck':'deck'} onMouseLeave={()=>setHover(null)}>
           {projects.map(([slug,title],i)=><a href={base+'/'+slug+'/'} key={title} className="print"
-            style={{'--n':pages?(i-1)*1.55:i-2.5,'--lift':pages?Math.pow(i-1,2):Math.pow(i-2.5,2)} as CSSProperties}
+            style={{'--n':pages?(i-1.5)*1.45:i-2.5,'--lift':pages?Math.pow(i-1.5,2):Math.pow(i-2.5,2)} as CSSProperties}
             aria-label={'Preview '+title} onMouseEnter={()=>setHover(i)}
             onFocus={()=>setHover(i)} onBlur={()=>setHover(null)}>
               <img src={base+'/'+i+'.webp'} alt=""/>

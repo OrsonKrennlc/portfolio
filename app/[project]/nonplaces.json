@@ -1,0 +1,223 @@
+{
+  "title": "NON-PLACES",
+  "intro": "By exploring the traditional non-place and its cultural consumption extension, this paper reveals the ephemeral and mobility of belonging and interpersonal relationship in modern society. It also highlights the changes in modern spatial and social connectivity and calls for people to think about how to build more lasting social connections and a sense of belonging in a rapidly changing environment.",
+  "group": "Group project:",
+  "credits": [
+    "Wu Tong \nLeader, research, sketch, assemble, layout",
+    "Li Siying\nPhoto, lighting, recording, VFX",
+    "Shen Junyang\nResearch, assemble, modeling, video editing",
+    "Tan Shuqi\nCoding, touchdesigner, assemble, video editing",
+    "Gao Runda\nassemble, transportation, welding, adjustment",
+    "Xu Xuewei\nResearch, modeling, video editing, prop making"
+  ],
+  "sections": [
+    "BACKGROUND",
+    "RESEARCH OF NON-PLACES",
+    "TYPES OF NON-PLACES",
+    "RELATED CONCEPTS",
+    "INTERVIEW",
+    "MAKING PROCESS",
+    "PROTOTYPE INSTALLATION",
+    "FLOW CHART",
+    "INTERACTIVE MODE",
+    "FINAL OUTCOME"
+  ],
+  "background": "With the deepening of globalization, people's lifestyle and space experience have undergone great changes. The popularization of modern means of transportation and the improvement of transportation networks make it easy for people to move long distances across geographical boundaries.\n\nThis high level of mobility has led to the creation of a large number of \"non-place\" Spaces, such as airports, highways, supermarkets, etc. These Spaces often lack a sense of identity, fail to generate human relationships, and are not historic.\n\nIn ultra-modern societies, individuals are constantly influenced by collective history, and the frame of reference for collective identity becomes unstable. This excess of individuals makes people more emotionally lonely. Individuals in \"non-place\" Spaces are often anonymous and find it difficult to form deep connections with others, thus exacerbating this sense of loneliness.",
+  "book": [
+    "\"Non-Places\"",
+    "is a term coined by French anthropologist Marc Auge in his book \"Non-Places: An Introduction to Ultra-Modern Anthropology\". Introduction to an Anthropology of Super modernity).",
+    "This concept mainly describes a series of emerging spatial forms with the acceleration of globalization and the strengthening of spatial mobility, which are significantly different from the traditional sense of \"Places\"."
+  ],
+  "definition": [
+    "Definition",
+    "Non-places are anthropological Spaces in which humans stay briefly, remain anonymous, and are not significant enough not to be called \"places.\" These Spaces often lack the sense of identity, connection and history that traditional places have. Examples of non-places include highways, hotel rooms, airports, shopping mall subway stations, theme parks, etc."
+  ],
+  "features": "Characteristics",
+  "traits": [
+    [
+      "No sense of belonging",
+      "(a holistic sense of belonging, such as religion, tradition, ritual)"
+    ],
+    [
+      "disconnectedness",
+      "(holistic connectedness, such as ethnic group, tribe, village, lineage)"
+    ],
+    [
+      "UNHISTORICITY",
+      "(holistic historicity: a sequence of events defined by the majority as events, a social fact perceived \"collectively\", a social fact to be interprete"
+    ]
+  ],
+  "steps": [
+    "Individual person",
+    "Enter",
+    "Space",
+    "State change"
+  ],
+  "paths": [
+    [
+      "Invested in emotion/formed an experience",
+      "Place"
+    ],
+    [
+      "No emotional involvement/formative experience",
+      "Non-place"
+    ]
+  ],
+  "summary": [
+    "SUMMARY",
+    "Any place always has a spatial form before people enter, it is abstract (waiting for concretization), potential (waiting for activation), neutral (waiting for denaturation). Once a person enters an individual, the state of space changes: it either becomes a \"place\" that belongs to the individual, provided that the individual engages in emotion and experience: encounters with events, encounters with people... ; Or it becomes a \"non-place\" that individuals pass through, such as airports, highways, supermarkets, etc."
+  ],
+  "types": [
+    [
+      "1. Transitional locations",
+      "These are usually places where people stay or transit for a short time, such as chain hotels, holiday clubs, refugee camps, etc. Although these places have the existence of physical space, due to their transitional and temporary nature, people often do not establish a deep connection with these Spaces or leave lasting memories."
+    ],
+    [
+      "2. Means of transport",
+      "Such as planes, trains and cars. Although these means of transport provide a space for people to move, due to their fluidity and transience, they do not constitute a \"place\" for people to stay or identify with for a long time."
+    ],
+    [
+      "3. Temporary places",
+      "Such as airports, train stations, theme parks, etc. These locations often have a clear functional purpose and opening hours, but people's activities in these places tend to be short-lived and do not form a lasting sense of belonging or place."
+    ],
+    [
+      "4. Daily consumption places",
+      "Such as large retail stores, supermarkets, cafes, restaurants, ATM machines, etc. Although these places are an indispensable part of People's Daily life, due to the unification and standardization of the services and goods they provide, people's activities in these places also lack specificity and are not easy to form a unique sense of place."
+    ],
+    [
+      "5. Non-terrestrial space communication",
+      "This includes virtual Spaces such as wired and wireless networks. These Spaces do not exist in the physical world, but rely on digital technologies and online platforms. People's activities in these virtual Spaces are often transient, unstable, and lack the same physical boundaries and limitations as physical Spaces."
+    ]
+  ],
+  "question": "Through what factors do non-places weaken people's sense of belonging and identity?",
+  "factors": [
+    "Non-place mobility and temporality",
+    "The standardization and unity of non-places",
+    "Non-place virtualization and digitization",
+    "The relationship between non-places and globalization"
+  ],
+  "liquid": "Liquid society refers to the mode of interaction between people, that is, various social relations are in a state of continuous \"liquefaction\". People in liquid modernity live a kind of liquid life. Specifically, modern people live in a time-intensive, space-compressed environment, and time becomes the most important factor in measuring the size of wisdom and ability. Society has changed from a solid state to a liquid state, resulting in people's way of thinking to \"fragmented\" and their way of behavior to \"irregular\".",
+  "society": [
+    [
+      "Liquid society",
+      "· Active social element\n· Not tight, not constant, not certain",
+      "· Surge of creativity\n· Prone to anxiety and depression"
+    ],
+    [
+      "Solid \nsociety",
+      "· Social elements solidify and do not flow",
+      "· Creativity and vitality are relatively low"
+    ]
+  ],
+  "comparison": [
+    "The relationship between liquid society and non-place:",
+    "Liquid society",
+    "Non-place"
+  ],
+  "rows": [
+    [
+      "Liquidity and \ntemporality",
+      "People in liquid societies are constantly moving and changing, and their lives are full of temporality and transition, which dovetailing with the concept of non-places.",
+      "Non-places are those temporary, transitional Spaces, such as airports, hotels, shopping malls, etc., where people stay for a short period of time without deep emotional connections."
+    ],
+    [
+      "Derootability",
+      "People lack a long-term sense of belonging and emotional connection to a particular place, which is similar to the characteristics of non-places.",
+      "Non-places are rooted Spaces where people do not usually form deep social relationships or emotional connections."
+    ],
+    [
+      "Anonymity",
+      "People in liquid societies are often in unfamiliar environments and do not have deep social bonds with those around them.",
+      "Non-places also have this anonymity, people in non-places are often strangers to each other."
+    ],
+    [
+      "Transition and \nfunctionality",
+      "The liquid society emphasizes the transition and functionality of life, and people attach importance to efficiency and function rather than emotion and belonging.",
+      "Non-places exist precisely to meet this functional need, providing a space for temporary stay and transition."
+    ]
+  ],
+  "interview": [
+    [
+      "1. What special experiences or memories did you have in airports, shopping malls, highway rest areas, etc. \n/Did they create special emotions\n/Did you feel like you were just \"passing through\" in these places?",
+      "There is no special memory, these belong to the public place, just a short stay, will not produce much emotion, just a \"passing\";And these places only serve as a \"tool\", a bridge and channel for me to achieve something."
+    ],
+    [
+      "2. Do you interact with strangers in these \"non-places\"?",
+      "No. Instead, avoid unnecessary interactions with strangers whenever possible."
+    ],
+    [
+      "3. Do you feel lonely or disconnected in these \"non-places\"?",
+      "Not with friends, but when you're alone and you don't interact with other people, you don't know people, you feel lonely."
+    ],
+    [
+      "4. What else do you feel?",
+      "I also feel anxious and impatient, because in these places I am surrounded by people who are crowded but don't know each other, who are unfamiliar but close to each other, and there may be many interactions that are not voluntary."
+    ],
+    [
+      "5. Do you have any experiences in your life that are part of the transition between place and non-place?",
+      "When I go to concerts, comic-con, things like people coming together for a purpose like culture, I get temporary emotions. But once the event was over and everyone had left, it was as if I was instantly disconnected from others, and the venue had no meaning for me."
+    ],
+    [
+      "6. Do you think the sense of belonging in a place will change over time",
+      "My sense of belonging to a place is fluid, changing with time and memory. For example, returning to this place after a long time may become a sense of trance and strangeness, rather than a sense of belonging."
+    ]
+  ],
+  "conclusion": [
+    "CONCLUSION",
+    "By exploring the traditional non-place and its cultural consumption extension, this paper reveals the ephemeral and mobility of belonging and interpersonal relationship in modern society. The final conclusions highlight changes in modern spatial and social connections, call for deep reflection on these changes, and explore how to build more lasting social connections and a sense of belonging in a rapidly changing environment."
+  ],
+  "making": [
+    "Design sketch",
+    "3d Modeling",
+    "Capture script"
+  ],
+  "prototype": [
+    "Our team assembled and set up the equipment at the shooting site. Before the official shooting, we carried out a step-by-step inspection to test whether the components were properly connected and operated.",
+    "The screen projection accelerates the motion and presents the frame effect."
+  ],
+  "sensor": "Infrared distance sensor",
+  "approaching": "Sensing someone approaching",
+  "choices": [
+    "Sensing no one approaching",
+    "Short pass",
+    "Stay"
+  ],
+  "meaning": [
+    "Indicates that the individual has not formed a deep connection/formed a lasting sense of belonging",
+    "It represents the emotional and experiential investment of the individual"
+  ],
+  "triggers": [
+    "The expansion and contraction of the air bag accelerate",
+    "The screen projection accelerates the motion and presents the frame effect",
+    "Trigger laser light irradiation, and change direction with the movement of the air bag"
+  ],
+  "results": [
+    [
+      "The air bag expands and contracts regularly",
+      "The screen projection slowly makes regular changes",
+      "The laser light didn't come on",
+      "Before people enter, it is the existing spatial form waiting for activation"
+    ],
+    [
+      "The air bag circulates again and expands and contracts regularly",
+      "Laser light extinction",
+      "Reflect the transitional and temporary nature of non-sites"
+    ],
+    [
+      "Continuous irregular changes of air bags and laser lights",
+      "Reflecting the emotional changes generated by people when they are in non-places, the space changes from non-places to places"
+    ]
+  ],
+  "control": [
+    "The ultrasonic sensor is used to measure the distance between the person and the sensor, and the data is smoothed, so that the effect of card frame can be generated after the data is imported into TD.",
+    "Several sets of air pumps are simultaneously aspirated or pumped by different codes"
+  ],
+  "processing": [
+    "The distance data is imported after ultrasonic ranging.",
+    "Use the negative value of the imported data in the \"translate\" section of the \"noise3\" element to make the image change with the data (i.e. the distance between the person and the sensor).",
+    "The main use of \"noise\" component to generate the image effect, and \"blur\" and other components to process the color.",
+    "Then the negative value of the imported data is used in the \"translate\" section of the \"noise3\" element, so that the image changes with the data (that is, the distance between the person and the sensor)."
+  ],
+  "link": "LINK:",
+  "film": "https://youtu.be/5BXbyE5UqCc"
+}

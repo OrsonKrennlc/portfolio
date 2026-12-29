@@ -21,6 +21,7 @@
   "dependencies": {
     "@fontsource-variable/manrope": "^6.0.0",
     "@fontsource/caveat": "^6.0.1",
+    "@fontsource/hind": "^6.0.0",
     "@fontsource/inter": "^6.0.1",
     "@fontsource/jetbrains-mono": "^6.0.1",
     "@fontsource/jost": "^6.0.0",
@@ -28,6 +29,7 @@
     "@fontsource/jura": "^6.0.1",
     "@fontsource/kodchasan": "^6.0.1",
     "@fontsource/kode-mono": "^6.0.0",
+    "@fontsource/lalezar": "^6.0.1",
     "@fontsource/marcellus-sc": "^6.0.0",
     "@fontsource/noto-sans": "^6.0.1",
     "@fontsource/playfair-display": "^6.0.1",

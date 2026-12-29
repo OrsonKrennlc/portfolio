@@ -79,4 +79,4 @@ footer a:last-child{justify-self:start}
 
 
 
-@media(max-width:760px){.trio-deck .print{top:19%;left:calc(27% + var(--n)*16%);transform:rotate(calc(var(--n)*7deg))}}
+@media(max-width:760px){.four-deck{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}.four-deck .print:nth-child(n){position:relative;inset:auto;width:100%;height:100%;transform:rotate(calc(var(--n)*5deg))}}
