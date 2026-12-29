@@ -112,10 +112,7 @@ body:has(.np):after{display:none}
 .np-film-title{display:flex;align-items:center;gap:3vw;margin-bottom:var(--gap)}
 .np-film-title h2{margin:0 auto 0 0}
 .np-film-title span{color:var(--tone)}
-.np-poster,.np iframe{width:100%;aspect-ratio:16/9;position:relative;display:grid;place-items:center;border:0}
-.np .np-poster img{position:absolute;height:100%;object-fit:cover}
-.np-poster span{position:relative;background:white;color:black;border-radius:2em;padding:.75em 1.8em}
-.np-poster:hover span{background:#ffd1e6}
+.np iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
 .np-gallery{display:grid;grid-template-columns:2.1fr 1fr;gap:.7vw;margin-top:2vw}
 .np .np-gallery img{height:100%;object-fit:cover;min-height:0}
 .np-gallery img:last-child{grid-column:1/-1}

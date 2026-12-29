@@ -47,6 +47,7 @@ for(const scale of [1,1.25,1.5,1.75,2]){
     const width=Math.round(1920/scale)
     const page=await browser.newPage({viewport:{width,height:Math.round(898/scale)},deviceScaleFactor:scale,reducedMotion:'reduce'})
     try{
+      await page.route('https://www.youtube-nocookie.com/**',r=>r.fulfill({body:'',contentType:'text/html'}))
       for(const slug of ['','roamline/','stillhere/','lightly/','non-places/']){
         await page.goto((process.env.PORTFOLIO_URL||'http://127.0.0.1:3212')+'/'+slug)
         await page.evaluate(()=>document.fonts.ready)
@@ -67,7 +68,12 @@ for(const slug of ['roamline','stillhere','lightly','non-places']){
     const errors:string[]=[]
     page.on('pageerror',error=>errors.push(error.message))
     page.on('response',res=>{if(res.status()>=400)errors.push(res.url())})
+    if(slug==='non-places')await page.route('https://www.youtube-nocookie.com/**',r=>r.fulfill({body:'',contentType:'text/html'}))
     await page.goto((process.env.PORTFOLIO_URL||'http://127.0.0.1:3212')+'/'+slug+'/')
+    if(slug==='non-places'){
+      await expect(page.getByRole('button',{name:/Play film/})).toHaveCount(0)
+      await expect(page.locator('#final-outcome iframe')).toHaveAttribute('src','https://www.youtube-nocookie.com/embed/5BXbyE5UqCc')
+    }
     await page.evaluate(async()=>{
       await document.fonts.ready
       await Promise.all([...document.images].map(img=>{img.loading='eager';return img.decode()}))
@@ -114,9 +120,6 @@ for(const slug of ['roamline','stillhere','lightly','non-places']){
       await expect(page.locator('.np-shots button').nth(1)).toBeFocused()
       await page.getByRole('button',{name:'Stay',exact:true}).click()
       await expect(page.locator('.np-results .selected')).toContainText('Continuous irregular')
-      await page.route('https://www.youtube-nocookie.com/**',r=>r.fulfill({body:'',contentType:'text/html'}))
-      await page.getByRole('button',{name:/Play film/}).click()
-      await expect(page.locator('iframe')).toHaveAttribute('src',/5BXbyE5UqCc/)
     }else if(slug==='lightly'){
       await page.locator('.vision button').first().press('Enter')
       await expect(page.locator('.vision [aria-pressed=true]')).toHaveCount(3)

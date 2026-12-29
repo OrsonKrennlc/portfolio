@@ -129,11 +129,9 @@ function InteractiveMode(){
 }
 
 function Outcome(){
-  const [play,set]=useState(false)
   return <section id="final-outcome">
     <div className="np-film-title"><h2>{d.sections[9]}</h2><span>{d.link}</span><a href={d.film} target="_blank" rel="noopener">{d.film}</a></div>
-    {play?<iframe title="Non-Places film" src={'https://www.youtube-nocookie.com/embed/'+d.film.split('/').pop()} allowFullScreen/>:
-      <button className="np-poster" onClick={()=>set(true)}>{photo(8062)}<span>Play film　↗</span></button>}
+    <iframe title="Non-Places film" src={'https://www.youtube-nocookie.com/embed/'+d.film.split('/').pop()} allowFullScreen/>
     <div className="np-gallery">{photo(8052,'The illuminated torso in fog')}{photo(8053,'Reflections on the head and body')}
       {photo(8056,'The projection enclosure')}{photo(8063,'Side view of the sculpture')}{photo(8058,'Laser, air tubing and surface details')}</div>
   </section>
