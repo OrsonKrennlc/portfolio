@@ -28,8 +28,17 @@ test('home content stays inside the same safe area',async({page})=>{
   await expect(page.locator('.gallery a[href$="/lightly/"]')).toHaveCount(1)
   const count=String(await page.locator('.gallery a').count()).padStart(2,'0')
   await expect(page.locator('.toolbar sup')).toHaveText(count)
-  await expect(page.locator('header sup')).toHaveText(count)
-  await expect(page.locator('.bar')).toContainText('01 — '+count)
+  for(const name of ['Back to Home','Home']){
+    await expect(page.getByRole('link',{name,exact:true})).toHaveAttribute('href','https://www.orsonkrennlc.cc.cd/')
+  }
+  await expect(page.getByRole('link',{name:'Github Repo'})).toHaveAttribute('href','https://github.com/OrsonKrennlc/portfolio')
+  for(const view of ['Index','Gallery']){
+    await page.getByRole('button',{name:view}).click()
+    const list=page.locator('.'+view.toLowerCase())
+    await expect(list.locator('a')).toHaveCount(6)
+    await expect(list.locator('.mountain img').last()).toHaveAttribute('src',/stories\/rm0-7.webp$/)
+    await expect(list.locator('.path img').last()).toHaveAttribute('src',/lightly\/0-6.webp$/)
+  }
   await page.evaluate(()=>document.fonts.ready)
   for(const width of [1920,2560,1440,390]){
     await page.setViewportSize({width,height:1080})
