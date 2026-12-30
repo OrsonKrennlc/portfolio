@@ -1,7 +1,7 @@
 'use client'
 
 import {useState} from 'react'
-import {base,pages} from '../projects'
+import {base} from '../projects'
 import {Rail} from './Controls'
 import d from './nonplaces.json'
 import sizes from './np-sizes.json'
@@ -17,7 +17,7 @@ function photo(id:string|number,alt='',eager=false){
   return <img width={width} height={height} loading={eager?'eager':'lazy'} src={base+'/non-places/'+id+'.webp'} alt={alt}/>
 }
 function Ends(){
-  return <div className="ends"><a href={base+'/#work'}>←　All works</a><a href={base+(pages?'/roamline/':'/post-injury/')}>Next　→</a></div>
+  return <div className="ends"><a href={base+'/#work'}>←　All works</a><a href={base+'/post-injury/'}>Next　→</a></div>
 }
 const note=([title,text]:string[])=><div className="np-note"><h3>{title}</h3><p>{text}</p></div>
 

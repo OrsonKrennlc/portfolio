@@ -48,7 +48,7 @@ for(const scale of [1,1.25,1.5,1.75,2]){
     const page=await browser.newPage({viewport:{width,height:Math.round(898/scale)},deviceScaleFactor:scale,reducedMotion:'reduce'})
     try{
       await page.route('https://www.youtube-nocookie.com/**',r=>r.fulfill({body:'',contentType:'text/html'}))
-      for(const slug of ['','roamline/','stillhere/','lightly/','non-places/']){
+      for(const slug of ['','roamline/','stillhere/','lightly/','non-places/','post-injury/','ready-set-shoot/']){
         await page.goto((process.env.PORTFOLIO_URL||'http://127.0.0.1:3212')+'/'+slug)
         await page.evaluate(()=>document.fonts.ready)
         const selectors=slug?['#overview .ends','.folio>.ends','.folio>section:nth-of-type(2) h2']:['header','.hero h1 svg','.gallery','footer']
@@ -63,12 +63,12 @@ for(const scale of [1,1.25,1.5,1.75,2]){
   })
 }
 
-for(const slug of ['roamline','stillhere','lightly','non-places']){
+for(const slug of ['roamline','stillhere','lightly','non-places','post-injury','ready-set-shoot']){
   test(slug+' at 1080p',async({page},info)=>{
     const errors:string[]=[]
     page.on('pageerror',error=>errors.push(error.message))
     page.on('response',res=>{if(res.status()>=400)errors.push(res.url())})
-    if(slug==='non-places')await page.route('https://www.youtube-nocookie.com/**',r=>r.fulfill({body:'',contentType:'text/html'}))
+    if(slug==='non-places'||slug==='post-injury')await page.route('https://www.youtube-nocookie.com/**',r=>r.fulfill({body:'',contentType:'text/html'}))
     await page.goto((process.env.PORTFOLIO_URL||'http://127.0.0.1:3212')+'/'+slug+'/')
     if(slug==='non-places'){
       await expect(page.getByRole('button',{name:/Play film/})).toHaveCount(0)
@@ -89,9 +89,13 @@ for(const slug of ['roamline','stillhere','lightly','non-places']){
         expect(box?.width).toBe(1440)
       }
     }
-    await expect(page.locator('#overview a')).toHaveCount(2)
+    await expect(page.locator('#overview .ends a')).toHaveCount(2)
+    if(slug==='post-injury'){
+      await expect(page.locator('.pi-hero a')).toHaveAttribute('href','#film')
+      await expect(page.locator('.pi-chart text').first()).toHaveCSS('font-size','15px')
+    }else await expect(page.locator('#overview a')).toHaveCount(2)
     const rail=page.locator('.rail')
-    const count=slug==='roamline'?14:slug==='stillhere'?13:11
+    const count=slug==='roamline'||slug==='post-injury'||slug==='ready-set-shoot'?14:slug==='stillhere'?13:11
     await expect(rail.locator('a')).toHaveCount(count)
     for(const link of await rail.locator('a').all()){
       await link.hover()
@@ -115,6 +119,46 @@ for(const slug of ['roamline','stillhere','lightly','non-places']){
       await shot('demo')
       await create.click()
       await expect(frame.getByText('Choose a start date.')).toBeVisible()
+    }else if(slug==='ready-set-shoot'){
+      await expect(page.locator('.rs-device iframe')).toHaveCount(3)
+      for(const [i,[action,result]] of [['Identify camera','Sample scan'],['Add gear','ND filter'],['Check conditions','Confirm spot on map']].entries()){
+        const frame=page.frameLocator('.rs-device iframe').nth(i)
+        await page.locator('.rs-device iframe').nth(i).evaluate(e=>e.scrollIntoView({block:'center',behavior:'instant'}))
+        await frame.getByRole('button',{name:new RegExp(action,'i')}).first().click()
+        await expect(frame.locator('body')).toContainText(result)
+      }
+      await page.mouse.move(50,100)
+      await page.getByRole('slider',{name:'Aperture'}).press('ArrowLeft')
+      await expect(page.locator('.rs-aperture [aria-pressed=true]')).toHaveText('f/4')
+      await page.locator('.rs-map button').nth(2).focus()
+      await expect(page.locator('.rs-map [aria-pressed=true]')).toContainText('805 g')
+      await page.locator('.rs-shots.count-5 button').first().click()
+      await page.keyboard.press('ArrowRight')
+      await expect(page.getByRole('dialog')).toHaveAccessibleName('Align')
+      await page.keyboard.press('Escape')
+      await page.getByRole('button',{name:'Motion',exact:true}).hover()
+      await expect(page.locator('.rs-choice [aria-pressed=true]')).toHaveText('Motion')
+      await page.locator('.rs-choice').last().locator('h3').hover()
+      await expect(page.locator('.rs-choice [aria-pressed=true]')).toHaveText('Depth')
+    }else if(slug==='post-injury'){
+      await expect(page.locator('#film')).toHaveAttribute('src','https://www.youtube-nocookie.com/embed/fR_PI3IgRDM')
+      await page.locator('.pi-chart button').first().focus()
+      await expect(page.locator('.pi-chart svg g').nth(1)).toHaveAttribute('opacity','0.38')
+      await page.locator('a[href="#mode-3"]').click()
+      const signal=page.locator('#mode-3 .pi-signals a').nth(2)
+      await signal.focus()
+      await expect(page.locator('#mode-3 .lit')).toHaveCount(2)
+      await expect(page.locator('#mode-3 .lit').last()).toContainText('Motor')
+      await signal.press('Enter')
+      await expect(page).toHaveURL(/#part-7534$/)
+      await page.getByRole('button',{name:'Circuit diagram'}).click()
+      await page.getByRole('button',{name:'Zoom'}).click()
+      await page.keyboard.press('Escape')
+      await page.locator('#hi-fi .pi-open').first().click()
+      await page.keyboard.press('ArrowRight')
+      await expect(page.getByRole('dialog')).toHaveAccessibleName('Data Page')
+      await page.keyboard.press('Escape')
+      await expect(page.locator('#hi-fi .pi-open').first()).toBeFocused()
     }else if(slug==='non-places'){
       await page.locator('.np-shots button').first().press('ArrowRight')
       await expect(page.locator('.np-shots button').nth(1)).toBeFocused()
@@ -150,5 +194,3 @@ for(const slug of ['roamline','stillhere','lightly','non-places']){
     expect(errors).toEqual([])
   })
 }
-
-

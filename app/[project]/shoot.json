@@ -1,0 +1,415 @@
+{
+  "title": "Ready.\nSet.\nShoot.",
+  "summary": "Individual project\n\nReady. Set. Shoot. is a toolkit for photographers switching from a phone to a mirrorless camera. It covers camera controls, packing and exposure on location.",
+  "intro": [
+    "From a phone to a camera",
+    "A phone usually sets the exposure automatically. On a mirrorless camera, a beginner can turn a dial and see the shutter speed change from 1/30 s to 1/15 s. What takes practice is predicting how that extra time will affect the picture, especially when the water is moving but the shore is still."
+  ],
+  "shipments": [
+    "Global digital camera shipments",
+    "CIPA reported 9.44 million digital camera shipments worldwide in 2025, up 11.2% from 8.49 million in 2024. Its February 2026 forecast put shipments for 2026 at 9.59 million, a further increase of 1.6%."
+  ],
+  "sales": [
+    [
+      "2024",
+      "8.49M",
+      "+10.0%"
+    ],
+    [
+      "2025",
+      "9.44M",
+      "+11.2%"
+    ],
+    [
+      "2026F",
+      "9.59M",
+      "+1.6%"
+    ]
+  ],
+  "idle": [
+    "How long does equipment go unused?",
+    "In the MPB survey, 65% of respondents had left equipment unused for at least a year. That figure includes the 55% who reported two years of disuse, so the two percentages describe overlapping groups."
+  ],
+  "shares": [
+    [
+      "65%",
+      "at least one year"
+    ],
+    [
+      "55%",
+      "two years"
+    ]
+  ],
+  "challenges": "Challenges for new photographers",
+  "products": [
+    [
+      "LensPal AR",
+      "What does this dial do?",
+      "The aperture dial on a beginner’s camera may be in a different place from the one shown in a tutorial. LensPal AR labels the controls in the phone’s live view. A sample portrait shows how the trees behind the subject soften as the aperture opens."
+    ],
+    [
+      "Pocket Pack",
+      "What did I forget?",
+      "A tripod can be packed while its quick-release plate is still on the desk. Pocket Pack links the two on the checklist. The bag layout also shows where each item fits and how moving a heavy lens changes the balance between the two sides."
+    ],
+    [
+      "Snap Helper",
+      "What should I adjust first?",
+      "By the time the tripod is ready, the light may have faded. Snap Helper asks which details need to stay sharp. To keep the shore and tower in focus, it suggests leaving the aperture at f/8 and slowing the shutter, even if the ripples blur."
+    ]
+  ],
+  "phone": [
+    "Phone use during a shoot",
+    "At home, a beginner can switch between two previews and study how the background changes. At sunset, looking down at a phone for too long can mean missing the shot. Snap Helper uses the saved shooting plan to narrow the choice to one exposure adjustment. The photographer can review the suggestion, put the phone away and set the value on the camera."
+  ],
+  "interview": "Learning camera controls",
+  "ian": [
+    "Ian Jiang",
+    "Ian creates short videos on Douyin. He began using a camera in 2025."
+  ],
+  "counts": [
+    [
+      "7,503",
+      "followers"
+    ],
+    [
+      "755K",
+      "total likes"
+    ]
+  ],
+  "posts": [
+    [
+      "Ian’s account",
+      "7.5K followers"
+    ],
+    [
+      "Breakout post",
+      "489K likes · 39K saves"
+    ],
+    [
+      "Other posts",
+      "73K+ likes"
+    ]
+  ],
+  "method": [
+    "Interview method",
+    "Ian walked through recent shoots in sequence, describing which control he reached for first and how he adjusted the camera as the light changed."
+  ],
+  "journey": [
+    "Three stages of a landscape shoot",
+    "Higher points indicate less difficulty. Both curves are hypotheses for future testing with beginners."
+  ],
+  "key": [
+    "WITHOUT GUIDANCE",
+    "PROPOSED EXPERIENCE"
+  ],
+  "stages": [
+    "AT HOME",
+    "BEFORE LEAVING",
+    "ON LOCATION"
+  ],
+  "ticks": [
+    "UNBOX",
+    "CONTROLS",
+    "MANUAL",
+    "CLEAR SHOT",
+    "PACK",
+    "MISSING PLATE",
+    "SETUP",
+    "SUNSET RUSH",
+    "ADJUST",
+    "FLAT IMAGE"
+  ],
+  "questions": "Interview questions and observations",
+  "prompts": [
+    [
+      "When you wanted to change the picture, which control did you reach for?",
+      "What did you expect to see? What did the screen or viewfinder show you?",
+      "A dark or blurry first shot",
+      "The manual identifies each dial, but a beginner still has to locate it and connect the setting to a change in the image."
+    ],
+    [
+      "Think of a recent shoot. How did you decide what to pack?",
+      "Was there anything you wished you’d brought? When did you notice, and what did you do next?",
+      "One missing part",
+      "A tripod without its quick-release plate may be unusable. A missing memory card or a flat battery can interrupt a shoot just as easily."
+    ],
+    [
+      "When the light changed, what did you stop paying attention to?",
+      "When did you set up, frame, focus and adjust exposure? Which decision could wait?",
+      "A short window at sunset",
+      "By the time the tripod is ready, the light may have changed. The photographer has only a few minutes to frame the shot and adjust exposure."
+    ]
+  ],
+  "brief": [
+    "Design priorities for\nbeginner photographers",
+    "Ian’s account of recent shoots and first-hand experience in the field helped identify where beginners need support, from finding a dial at home to choosing an exposure at sunset."
+  ],
+  "priorities": [
+    [
+      "Camera controls and image previews",
+      "A beginner following a portrait tutorial may have trouble finding the aperture dial on a different camera model. LensPal AR labels the dial in the phone’s live view. Switching between two previews shows how the same background looks at f/8 and f/2.8."
+    ],
+    [
+      "Equipment and packing checks",
+      "A tripod on the checklist is easy to tick off while the plate is still on the desk. Pocket Pack links the two and shows whether the gear fits in the chosen bag."
+    ],
+    [
+      "Exposure guidance on location",
+      "At sunset, a slower shutter speed can brighten the image but blur the ripples on a lake. Snap Helper asks which details should stay sharp. If the photographer wants to freeze the water, the app suggests keeping the shutter speed and raising ISO. It also warns that the higher ISO may make the image look grainier."
+    ]
+  ],
+  "tests": "Proposed tests would check whether beginners can explain a dial’s effect, spot a missing plate and return to framing without checking the phone again.",
+  "lens": [
+    "LensPal AR",
+    "The dial shown in a tutorial may be in a different place on the learner’s camera. LensPal AR labels the controls in the phone’s live view and previews the effect of each adjustment."
+  ],
+  "exchanges": [
+    [
+      "You",
+      "I can’t find the dial from the tutorial.",
+      "Choose your model. Do the labels line up with the controls on your camera?",
+      "LensPal",
+      "Control alignment",
+      "If a label points to the wrong dial, the learner can correct the alignment before locking the labels in place."
+    ],
+    [
+      "You",
+      "How do I soften the background?",
+      "Try a smaller f-number. Tap Compare and watch the trees behind your subject.",
+      "LensPal",
+      "Aperture comparison",
+      "Tapping Compare switches between the original and the preview so the learner can check how much detail remains in the trees."
+    ],
+    [
+      "You",
+      "The trees look softer, but her eyes are blurry.",
+      "Focus on her eyes. If only one eye is sharp at f/2.8, try f/4 to bring both into focus.",
+      "LensPal",
+      "Hints during practice",
+      "Hint suggests one change to try. Retry keeps the same portrait on screen so the learner can check whether both eyes are in focus."
+    ]
+  ],
+  "aperture": [
+    "Aperture controls",
+    "Drag the slider for a quick adjustment or tap the plus and minus buttons to change the aperture one step at a time.",
+    "More background detail",
+    "Softer background"
+  ],
+  "stops": [
+    "f/8",
+    "f/5.6",
+    "f/4",
+    "f/2.8"
+  ],
+  "setup": "From setup to a first portrait",
+  "steps": [
+    "Identify",
+    "Align",
+    "Explore",
+    "Preview",
+    "Practice"
+  ],
+  "ar": "Proposed AR implementation",
+  "implementation": [
+    [
+      "Model profile",
+      "Each camera model has a map of its controls. If the scan fails, the learner can select the model manually and check where the labels appear."
+    ],
+    [
+      "AR tracking",
+      "The labels track the controls as the phone moves. If they drift, tapping Recalibrate lets the learner realign them."
+    ],
+    [
+      "Simulation",
+      "A sample scene shows how a setting affects the image. After comparing it with the original, the learner applies the setting manually on the camera."
+    ]
+  ],
+  "pack": [
+    "Pocket Pack",
+    "Packing for a shoot",
+    "A tripod may be in the bag while its quick-release plate is still on the desk. Pocket Pack checks for missing parts and shows how the weight is distributed."
+  ],
+  "linked": "Linked gear",
+  "gear": [
+    [
+      "Tripod",
+      "Packed"
+    ],
+    [
+      "Quick-release plate",
+      "Packed"
+    ],
+    [
+      "Plate pouch",
+      "Unconfirmed"
+    ]
+  ],
+  "planned": [
+    "Planned and packed items",
+    "The layout shows where all nine items fit. The checklist records what’s actually packed. The plate pouch is still unchecked."
+  ],
+  "balancing": [
+    "Balancing the bag",
+    "HANGZHOU SHOOT",
+    "18 L / 3.4 kg"
+  ],
+  "hotspots": [
+    [
+      "Camera body",
+      "680 g"
+    ],
+    [
+      "50 mm prime",
+      "175 g"
+    ],
+    [
+      "24–70 mm",
+      "805 g"
+    ],
+    [
+      "Tripod",
+      "710 g"
+    ]
+  ],
+  "swap": [
+    "Swap the two lenses",
+    "Move the heavier zoom to the middle-left compartment."
+  ],
+  "distribution": [
+    [
+      "BEFORE",
+      "38% left   /   62% right"
+    ],
+    [
+      "AFTER",
+      "47% left   /   53% right"
+    ]
+  ],
+  "checks": "Final packing checks",
+  "packing": [
+    [
+      "Redistributing the weight",
+      "The 24–70 mm zoom and tripod together put 62% of the load on the right. The packing map suggests switching the 805 g zoom with the 175 g prime in the middle-left compartment. Tapping “Apply move” brings the split to 47% on the left and 53% on the right. The tripod stays in place."
+    ],
+    [
+      "An unresolved warning",
+      "After the swap, five of the six checks pass. The tripod and quick-release plate are both marked as packed, but the plate pouch is still unchecked. The photographer can tap “Fix” to verify the pouch or save the kit and leave the warning visible in the packing report."
+    ]
+  ],
+  "bagScreens": [
+    "Home & Loadouts",
+    "Plan the Shoot",
+    "Check the Kit",
+    "Choose a Bag",
+    "Pack Report",
+    "Gear Library"
+  ],
+  "snap": [
+    "Snap Helper",
+    "Exposure adjustments in changing light",
+    "At sunset, the light can change while a photographer sets up a tripod. Snap Helper uses the planned shot as a starting point for adjusting exposure."
+  ],
+  "sequence": [
+    [
+      "Plan",
+      "What’s in the shooting plan?",
+      "The plan calls for a centered view of the tower from South Lake Island with an 85 mm lens."
+    ],
+    [
+      "Check",
+      "How has the light changed?",
+      "The sky has turned overcast. A tripod makes it possible to use a slower shutter speed for the stationary tower."
+    ],
+    [
+      "Choose",
+      "Which details need to stay sharp?",
+      "Snap Helper suggests a setting based on whether the priority is to freeze the ripples or keep the shore and tower in focus."
+    ],
+    [
+      "Frame",
+      "How should the tower line up?",
+      "The grid helps center the tower. Clean hides the grid, and a field note records the conditions and settings for the next visit."
+    ]
+  ],
+  "exposure": [
+    "Motion and depth of field",
+    "A beginner may have a clear idea of how the water should look but be unsure which setting to change. Snap Helper asks about the intended image before suggesting a shutter speed or aperture."
+  ],
+  "choice": [
+    [
+      "Motion",
+      "Freeze the ripples on the lake",
+      "A fast shutter speed freezes the ripples. As the light fades, Snap Helper suggests raising ISO to maintain that speed and warns that the photo may look grainier."
+    ],
+    [
+      "Depth",
+      "Keep the shore and tower in focus",
+      "For this shot, the photographer keeps the aperture at f/8 to hold the shore and tower in focus. A tripod keeps the camera steady during a longer exposure, but the ripples may blur."
+    ]
+  ],
+  "example": [
+    "A one-stop change at South Lake Island",
+    "The light drops by one stop. With the composition fixed, the photographer reviews the new exposure before changing the shutter speed on the camera."
+  ],
+  "columns": [
+    "BEFORE",
+    "AFTER",
+    "EFFECT"
+  ],
+  "table": [
+    [
+      "Sky",
+      "Partly cloudy",
+      "Overcast",
+      "The photographer confirms the overcast sky."
+    ],
+    [
+      "Shutter",
+      "1/30 s",
+      "1/15 s",
+      "Twice the exposure time lets in twice as much light."
+    ],
+    [
+      "Aperture",
+      "f/8",
+      "f/8",
+      "Depth of field remains unchanged."
+    ],
+    [
+      "ISO",
+      "100",
+      "100",
+      "The tripod allows a longer exposure at ISO 100."
+    ]
+  ],
+  "field": "Exposure on location",
+  "advice": [
+    [
+      "Updating the shooting plan",
+      "The plan for South Lake Island calls for an 85 mm lens and a tripod. The photographer can check the local weather in Snap Helper or enter the conditions by hand. When the sky turns overcast, the app flags the change in light and keeps the original viewpoint and framing."
+    ],
+    [
+      "Reviewing the suggested settings",
+      "Snap Helper suggests changing the shutter speed from 1/30 s to 1/15 s while keeping f/8 and ISO 100. The photographer can tap Adjust before setting the exposure on the camera, then use the grid to center the tower. Clean hides the grid. A field note saves the settings for next time."
+    ]
+  ],
+  "fieldScreens": [
+    "Community",
+    "Photo Guide",
+    "Shooting Brief",
+    "Photo Route",
+    "Viewfinder",
+    "Field Note"
+  ],
+  "urls": [
+    "https://www.orsonkrennlc.cc.cd/portfolio-demo/lenspal-ar/",
+    "https://www.orsonkrennlc.cc.cd/portfolio-demo/pocket-pack/",
+    "https://www.orsonkrennlc.cc.cd/portfolio-demo/snap-helper/"
+  ],
+  "guides": [
+    "Identify the camera, align the labels and try a different aperture in the portrait exercise.",
+    "Check the tripod and its quick-release plate, then swap the lenses to see how the weight shifts.",
+    "Check the light at South Lake Island, choose what to keep sharp and review the suggested settings."
+  ]
+}

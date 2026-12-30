@@ -1,0 +1,219 @@
+.folio.pi{
+  --tone:#1c2b40;--sea:#317970;--rule:#ced3d6;--sheet:#f8f8f6;--g:clamp(32px,4vw,110px);
+  background:var(--sheet);color:#363d44;font:400 clamp(17px,1.3vw,34px)/1.36 'Source Sans 3',sans-serif
+}
+body:has(.pi):after{display:none}
+.pi .ends,.pi .rail{font:600 clamp(17px,1.25vw,32px)/1.22 'Source Sans 3',sans-serif;color:var(--tone)}
+.pi :is(h2,h3,h4,strong){color:var(--tone);font-weight:600}
+.folio.pi h2{font:600 clamp(34px,2.71vw,74px)/1.22 'Source Sans 3',sans-serif;letter-spacing:.04em;margin-bottom:var(--g)}
+.pi h3{font-size:1.32em}
+.pi h4{font-size:1.05em}
+.pi p{max-width:none}
+.pi .ruled{border-top:1px solid var(--rule);margin-top:var(--g);padding-top:var(--g)}
+.pi li{margin:1em 0}
+.pi ul{padding-left:1.15em}
+.pi li::marker{color:var(--sea)}
+.pi #observation li::marker{color:#cf6c6a}
+.pi :focus-visible{outline:3px solid #478e84;outline-offset:4px}
+.pi .pi-white,.pi #background,.pi #observation,.pi #training-technologies,.pi #development,.pi #fabrication,.pi #final-output,.pi-mode:nth-of-type(odd){background:white}
+.pi-white,.pi-mode,.pi-guide,.pi-testing,.pi-insight{margin-inline:calc(-1 * var(--pad) / .75);padding:5vw calc(var(--pad) / .75)}
+.pi #define,.pi #modules,.pi #interactive-process,.pi #fabrication,.pi #observation{padding-bottom:0}
+.pi-white,.pi-guide,.pi-testing,.pi #training-technologies>div+div{margin-top:calc(var(--g)*1.4)}
+.pi-pair,.pi-grid,.pi-call,.pi-hero,.pi-effects,.pi-needs,.pi-device,.pi-setup{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--g);align-items:center
+}
+.pi-grid{gap:2.3vw 1.6vw;align-items:start}
+.pi-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pi-grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.pi-call{grid-template-columns:28% 1fr;align-items:start;margin-top:var(--g)}
+.pi-call>p{font-size:1.5em;font-weight:600;color:var(--tone);line-height:1.24}
+.pi-strip,.pi-line,.pi-details,.pi-band,.pi-brain>div,.pi-techniques>div{display:flex;gap:1vw;align-items:center}
+.pi-strip>div,.pi-details>div,.pi-band strong{flex:1;min-width:0}
+.pi-line img{width:21%;max-height:4em}
+.pi-line span{color:var(--sea);margin-left:auto}
+.pi-line+.pi-line{margin-top:1em}
+.pi .pi-grid,.pi-code,.pi-line{font-size:.94em}
+.folio.pi #overview{background:var(--sheet);font:inherit;min-height:100svh}
+.pi-hero{grid-template-columns:47% 48.68%;justify-content:space-between;gap:0;padding:3.1vw 0;min-height:calc(100svh - 5vw)}
+.pi-hero>div{color:var(--tone);font-weight:600;font-size:1.05em}
+.pi-hero h1,.pi-insight h3,.pi #final-output h3{font:400 2.96vw/1.07 'Sigmar One',sans-serif;white-space:pre-line;letter-spacing:-.02em;margin:3.6vw 0 4vw}
+.pi-hero p{color:#363d44;font-weight:400;width:94%}
+.pi-hero a,.pi #final-output a{margin-top:4.5vw;font-size:.82em;overflow-wrap:anywhere;display:block}
+.pi .pi-hero img{height:clamp(40vw,80svh,47vw);object-fit:cover}
+.pi #background>.pi-pair:first-of-type>div:first-child img{width:28%;margin:2vw auto 0}
+.pi-chart{display:flex;flex-direction:column;align-items:center}
+.pi-chart h4{text-align:center;max-width:11em;color:#5c7b35}
+.pi-chart+.pi-chart h4{color:var(--sea)}
+.pi-chart svg{width:85%;margin-bottom:.75em}
+.pi-chart text{fill:var(--tone);font-weight:600;pointer-events:none}
+.pi-chart svg g{cursor:pointer}
+.pi-chart button{font-size:.86em;width:100%;padding:.25em;gap:.55em;justify-content:flex-start}
+.pi-chart button:hover{background:#eef2eb}
+.pi-chart button i{width:1em;height:1em}
+.pi-chart button span{margin-left:auto}
+.pi #research h3{display:flex;align-items:flex-start;gap:.9em}
+.pi #research h3 b{background:var(--tone);padding:.18em .55em;color:white}
+.pi #research .pi-grid img{margin-bottom:.4em}
+.pi #research>.pi-pair>img{max-height:36vw}
+.pi #observation>.pi-pair>img{max-height:40vw}
+.pi #observation>h3{color:var(--sea);margin:2em 0}
+.pi-insight{background:var(--tone);padding-block:6vw}
+.pi .pi-insight>*{color:white;margin:0}
+.pi .pi-insight p{font-size:1.34em}
+.pi-effects{grid-template-columns:34% 36% 19%;justify-content:space-between;gap:0}
+.pi-effects>div:last-child{color:#ba4c4c;font-weight:600}
+.pi-effects>div:last-child img{width:24%;margin-bottom:1em}
+.pi .pi-stages{gap:1vw;font-size:.88em}
+.pi-stages>div{padding:1em;height:100%;background:#edeeeb}
+.pi-stages>div:nth-child(even){background:#e4e9e9}
+.pi-stages>div:is(:hover,:focus){box-shadow:inset 0 -5px var(--sea)}
+.pi-brain{margin-top:var(--g);font-size:.92em}
+.pi-brain>div>img{width:35%}
+.pi-brain>div>div>img{width:13%;margin-bottom:.7em}
+.pi-techniques>div{align-items:flex-start}
+.pi-techniques img{width:13%;max-height:5em}
+.pi .pi-techniques p{margin:0}
+.pi .pi-white .ruled{align-items:start}
+.pi #define .pi-strip,.pi #define p+img{margin-top:2em;max-width:90%}
+.pi #define .pi-strip img{height:9vw}
+.pi #problem-statement{background:linear-gradient(30deg,#d7ded9 5%,#e8eeea 52%)}
+.pi #problem-statement .pi-pair p{font-size:1.25em}
+.pi #problem-statement img{max-height:25vw}
+.pi-band{gap:2.4vw;margin:var(--g) 0}
+.pi-band strong{position:relative;text-align:center;padding:1.3em 0;color:white;background:var(--tone);font-size:1.2em}
+.pi-band strong+strong:before{content:'&';color:var(--tone);position:absolute;right:100%;width:2.4vw}
+.pi-needs{grid-template-columns:repeat(5,1fr);gap:2vw;font-size:.92em;align-items:start}
+.pi-needs>div{border-top:5px solid #95af66;padding-top:1.5em}
+.pi-needs>div:nth-child(even){border-color:var(--sea)}
+.pi #problem-statement .pi-call h2{color:var(--sea)}
+.pi #training-technologies img,.pi #ideate img{height:12vw;margin-bottom:3vw;object-position:left center}
+.pi #ideate img{height:16vw}
+.pi #development p+img{max-height:14vw}
+.pi #development .pi-grid{gap:.8vw}
+.pi .pi-parts>div{padding-top:1.4vw;border-top:1px solid var(--rule);height:100%;scroll-margin:18vh}
+.pi-parts img{height:8vw;object-position:left;margin-bottom:1.6vw}
+.pi .pi-parts h3{margin:0 0 .5em}
+.pi-parts>div:is(:target,:hover,:focus){background:#e4eee9}
+.pi-code-image{position:relative}
+.pi-code-image i{position:absolute;inset-inline:0;box-shadow:inset 0 0 0 2px var(--sea);background:#478e8418;pointer-events:none}
+.pi-code>div>button{display:block;border-left:6px solid;padding:.45em 1em;margin-top:1.5em}
+.pi-open{display:flex;flex-direction:column;width:100%;cursor:zoom-in;gap:1em}
+.pi-open:is(:hover,:focus-visible) img{filter:drop-shadow(0 6px 8px #13263830)}
+body:has(.pi dialog[open]){overflow:hidden}
+.pi dialog{padding:0;border:0;background:transparent;color:white;width:92vw;max-width:92vw;overflow:hidden}
+.pi dialog::backdrop{background:#0c1729ed}
+.pi-view{height:78svh;overflow:auto}
+.pi .pi-view button{display:block;width:100%;cursor:zoom-in}
+.pi .pi-view img{width:100%;height:78svh}
+.pi .pi-view button[aria-pressed=true]{width:max(160%,1000px);cursor:zoom-out}
+.pi .pi-view button[aria-pressed=true] img{height:155svh}
+.pi-tools{display:flex;justify-content:center;align-items:center;gap:2vw;padding-top:1em}
+.pi-tools button{font-size:30px;min-width:44px;justify-content:center}
+.pi-setup{grid-template-columns:28% 8% 22% 8% 23%;align-items:start;justify-content:space-between;gap:0;margin:var(--g) 0}
+.pi-setup img{height:17vw;margin-bottom:2em}
+.pi-setup span,.pi-device>span{color:var(--sea);font-size:2em}
+.pi-setup span{padding-top:6vw}
+.pi #interactive-process nav{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3vw;margin-bottom:var(--g)}
+.pi #interactive-process nav a{border-top:1px solid;padding:1em 0;justify-content:space-between;font-weight:600}
+.pi-mode h3{font-size:1.65em;margin-bottom:var(--g)}
+.pi-mode h3 span{display:inline-block;width:20%;color:var(--sea)}
+.pi-device{grid-template-columns:15% 5% 28% 39%;gap:0;justify-content:space-between}
+.pi-device h4{display:flex;align-items:center;justify-content:space-between;color:var(--sea);margin:1em 0 .4em}
+.pi-device h4 img{width:18%}
+.pi-signals a{display:flex;padding:.5em;gap:1.1vw;font-size:.9em;min-height:6em}
+.pi-signals strong{display:block;color:var(--sea)}
+.pi-signals a img{width:18%;max-height:3em}
+.pi-signals .lit{background:#d8ece6}
+.pi-signals .dim{opacity:.45}
+.pi-report>div{display:flex;align-items:center;gap:1em;color:var(--sea);margin-bottom:.8em}
+.pi-report img{width:12%}
+.pi #hi-fi{background:#ecedec}
+.pi #hi-fi .pi-open img{height:33vw}
+.pi #fabrication>div+div{margin-top:var(--g)}
+.pi #fabrication>div:not(.pi-guide) h2{border-left:.22em solid #80bdae;padding-left:.8em;font-size:1.6em;margin-bottom:1.5em}
+.pi #fabrication>div:nth-child(2) h2{border-color:#d37975}
+.pi #fabrication>div:nth-child(3) h2{border-color:#d6b566}
+.pi #fabrication>div:nth-child(4) h2{border-color:#81a5ba}
+.pi #fabrication>div:not(.pi-guide) .pi-grid{gap:1vw;align-items:center}
+.pi-details{text-align:center;font-size:.86em}
+.pi-details img{width:72%;margin:0 auto 1em}
+.pi-guide,.pi-testing{background:var(--sheet)}
+.pi-guide img{background:#e7e7e7;height:12vw;border-bottom:3px solid #7ea2bb}
+.pi-guide strong{display:block;font-size:1.65em;color:#628ba6;margin:.85em 0}
+.pi #final-output h3{font-size:1.27em;margin:2em 0 .8em}
+.pi #final-output a{color:var(--sea);margin-top:1.6em}
+.pi iframe{display:block;width:100%;aspect-ratio:16/9;border:none;margin-top:var(--g);scroll-margin:4vh}
+.pi-testing{margin-bottom:var(--g)}
+.pi-testing>.pi-pair:first-child{margin-bottom:var(--g)}
+.pi-testing .pi-strip+.pi-strip{margin:1vw 0 var(--g)}
+.pi-testing .pi-pair:last-child img{max-height:26vw}
+.pi #final-output .pi-call p{font:inherit;color:inherit}
+
+@media(max-width:1100px){
+  .pi .pi-grid,.pi .pi-chart button{font-size:1em}
+  .pi-chart button{font-size:.9em}
+  .pi .pi-stages{grid-template-columns:repeat(2,1fr)}
+  .pi .pi-signals a{font-size:.95em}
+  .pi-line{flex-wrap:wrap}
+  .pi-needs{grid-template-columns:repeat(3,1fr)}
+  .pi .pi-details{font-size:.82em}
+}
+@media(max-width:760px){
+  .folio.pi{--pad:6vw}
+  .pi-white,.pi-mode,.pi-guide,.pi-testing,.pi-insight{margin-inline:-6vw;padding:48px 6vw}
+  .pi-pair,.pi-grid.three,.pi-call,.pi-hero,.pi-effects,.pi-brain,.pi-techniques,.pi-signals,.pi-needs{grid-template-columns:minmax(0,1fr);gap:28px}
+  .pi-grid.four{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 4vw}
+  .pi-grid.two{gap:18px}
+  .pi .pi-hero{padding:38px 0;min-height:auto}
+  .pi-hero h1{font-size:7vw;margin:32px 0}
+  .pi-hero a,.pi #final-output a{font-size:.9em;overflow-wrap:anywhere}
+  .pi .pi-hero img{height:85vw}
+  .pi h3{font-size:1.25em}
+  .pi .pi-call h2,.pi .pi-call h3{margin:0}
+  .pi .pi-call p{font-size:1.25em}
+  .pi .pi-chart button{font-size:14px;gap:4px;text-align:left}
+  .pi-chart button i{flex-shrink:0;width:10px;height:10px}
+  .pi-chart h4{font-size:1em;min-height:3.6em}
+  .pi #background .pi-grid{gap:8px}
+  .pi #research>.pi-pair>img,.pi #observation>.pi-pair>img,.pi #problem-statement img,.pi-testing .pi-pair:last-child img{max-height:90vw}
+  .pi #research .pi-pair.ruled{gap:4px}
+  .pi-line{flex-wrap:nowrap;gap:1em}
+  .pi-line span{width:1.5em;text-align:center;transform:rotate(90deg)}
+  .pi-effects>div:last-child{display:flex;align-items:center;gap:1em}
+  .pi-effects>div:last-child img{width:12%}
+  .pi .pi-stages{gap:10px;font-size:.94em}
+  .pi-stages>div{padding:.75em;overflow-wrap:anywhere}
+  .pi-brain>div,.pi-techniques>div{gap:1em}
+  .pi #define .pi-strip img,.pi #development p+img{height:32vw;max-height:32vw}
+  .pi-band{font-size:3.4vw;gap:4vw}
+  .pi-band strong+strong:before{width:4vw}
+  .pi-needs>div{padding-top:.6em}
+  .pi #training-technologies img,.pi #ideate img{height:auto;max-height:62vw;margin-bottom:20px}
+  .pi .pi-parts{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 4vw}
+  .pi .pi-parts h3{font-size:1.1em}
+  .pi .pi-parts img{height:24vw;margin:16px 0}
+  .pi-setup{grid-template-columns:1fr;gap:16px;text-align:center}
+  .pi-setup img{height:52vw;margin-bottom:1em}
+  .pi-setup span{padding:0;transform:rotate(90deg)}
+  .pi #interactive-process nav{grid-template-columns:1fr 1fr;gap:0 6vw}
+  .pi-mode h3 span{display:block;width:auto;margin-bottom:.5em}
+  .pi-device{grid-template-columns:26% 10% 52%;row-gap:32px}
+  .pi-device>div{grid-column:1/-1}
+  .pi-signals a{gap:1em}
+  .pi .pi-signals{gap:12px}
+  .pi .pi-signals>div+div{border-top:1px solid var(--rule);padding-top:12px}
+  .pi #hi-fi .pi-open img{height:83vw}
+  .pi #fabrication>div:not(.pi-guide) .pi-grid{grid-template-columns:1fr 1fr;gap:3vw}
+  .pi .pi-details{grid-column:1/-1;margin-top:18px;font-size:1em}
+  .pi-guide img{height:30vw}
+  .pi-testing .pi-strip{display:grid;grid-template-columns:1fr 1fr;gap:3vw}
+  .pi-testing .pi-strip+.pi-strip{margin-top:3vw}
+  .pi-testing .pi-strip+.pi-strip>div:last-child{grid-column:1/-1}
+  .pi-tools span{font-size:15px}
+}
+@media(max-width:380px){
+  .pi #background .pi-grid,.pi .pi-stages,.pi .pi-guide .pi-grid{grid-template-columns:1fr}
+  .pi-chart{max-width:215px;margin:12px auto;width:100%}
+  .pi-guide img{height:59vw}
+}
+
